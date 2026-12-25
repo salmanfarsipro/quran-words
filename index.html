@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0e8f5e">
+<meta name="application-name" content="কুরআন ওয়ার্ডস - অনুবাদ">
+<title>কুরআন ওয়ার্ডস - অনুবাদ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%230f9f68%27%20d%3D%27M50%200l14.600%2014.600h20.800v20.800L100%2050%2085.400%2064.600v20.800H64.600L50%20100%2035.400%2085.400H14.600V64.600L0%2050l14.600-14.600V14.600h20.800z%27/%3E%3Cpath%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%277%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20d%3D%27M30%2062c8%208%2032%208%2040%200M38%2046l12-14%2012%2014%27/%3E%3C/svg%3E">
+<!-- ফন্টগুলো font ফোল্ডারে: Hind Siliguri ও Scheherazade New (SIL Open Font License), Kohinoor (শুধু ব্যক্তিগত ব্যবহার) -->
+<style>
+@font-face{font-family:QWArabic;font-style:normal;font-weight:400;src:url(font/ScheherazadeNew-Regular.woff2) format('woff2');font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:400 500;src:url(font/HindSiliguri-Regular-bangla.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:400 500;src:url(font/HindSiliguri-Regular-english.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212;font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:600;src:url(font/HindSiliguri-SemiBold-bangla.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:600;src:url(font/HindSiliguri-SemiBold-english.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212;font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:700 800;src:url(font/HindSiliguri-Bold-bangla.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;font-display:block}
+@font-face{font-family:QWBody;font-style:normal;font-weight:700 800;src:url(font/HindSiliguri-Bold-english.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212;font-display:block}
+@font-face{font-family:QWNum;font-style:normal;font-weight:400 500;src:url(font/Kohinoor-Book.otf) format('opentype');unicode-range:U+0025,U+002B,U+0030-0039;font-display:swap;ascent-override:111.6%;descent-override:50.1%;line-gap-override:0%}
+@font-face{font-family:QWNum;font-style:normal;font-weight:600;src:url(font/Kohinoor-Medium.otf) format('opentype');unicode-range:U+0025,U+002B,U+0030-0039;font-display:swap;ascent-override:111.6%;descent-override:50.1%;line-gap-override:0%}
+@font-face{font-family:QWNum;font-style:normal;font-weight:700 800;src:url(font/Kohinoor-Bold.otf) format('opentype');unicode-range:U+0025,U+002B,U+0030-0039;font-display:swap;ascent-override:111.6%;descent-override:50.1%;line-gap-override:0%}
+:root{
+  --bg:#edf6f1;--card:#fff;--ink:#0f2a21;--mut:#5f786e;--line:#d9e9e1;--line2:#c4ddd1;
+  --pri:#0f9f68;--pri-d:#087049;--pri-l:#dff5ea;--head:#0e8f5e;
+  --gold:#f6b42c;--gold-d:#c4850a;--gold-l:#fff3d6;
+  --red:#ef424a;--red-d:#bd2b32;--red-l:#fde8e9;--red-ink:#9d1c22;
+  --teal:#0b7f73;--ok-ink:#07633f;--fs:1;
+  --fh:'QWNum','QWBody','Noto Sans Bengali',sans-serif;--fb:'QWNum','QWBody','Noto Sans Bengali',sans-serif;--fa:'QWArabic','Scheherazade New','Amiri Quran',serif;
+}
+:root[data-theme=dark]{
+  --bg:#0b1612;--card:#13231d;--ink:#eaf6f0;--mut:#93ab9f;--line:#22372e;--line2:#2d473b;
+  --pri:#17ad74;--pri-d:#0a6a46;--pri-l:#153529;--head:#0c6e4a;
+  --gold-l:#362a10;--red-l:#3a1b1e;--red-ink:#ffb3b6;--teal:#5fd3c3;--ok-ink:#8ff0c2;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+input{-webkit-user-select:text;user-select:text}
+html,body{touch-action:pan-x pan-y;overscroll-behavior:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;overflow-x:hidden;min-height:100vh}
+button,input{font:inherit;color:inherit;border:0;background:none;border-radius:0;-webkit-appearance:none;appearance:none}
+button{cursor:pointer;touch-action:pan-x pan-y}
+button:disabled{cursor:default}
+:focus{outline:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+::selection{background:var(--pri-l)}
+::-webkit-scrollbar{width:0;height:0}
+i{font-style:normal}
+[hidden]{display:none!important}
+.ar{font-family:var(--fa);direction:rtl;font-weight:400;line-height:2;letter-spacing:0;unicode-bidi:isolate}
+#app{max-width:520px;margin:0 auto;min-height:100vh;position:relative}
+.h{font-family:var(--fh);font-weight:700;line-height:1.3}
+.mut{color:var(--mut)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* icons: drawn in code, painted with the current text colour */
+.ic{display:inline-block;width:1.25em;height:1.25em;flex:none;background:currentColor;vertical-align:-.25em;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+
+/* 8-point star */
+.star8{clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.num{width:42px;height:42px;flex:none;display:grid;place-items:center;background:var(--pri-l);color:var(--ok-ink);font-family:var(--fh);font-weight:700;font-size:14px}
+
+/* 3D buttons and cards */
+.btn{--c:var(--pri);--s:var(--pri-d);display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:10px 18px;border-radius:18px;background:var(--c);color:#fff;font-family:var(--fh);font-weight:700;font-size:18px;box-shadow:0 5px 0 var(--s);margin-bottom:5px;transition:transform .08s,box-shadow .08s,filter .2s;text-align:center}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--s)}
+.btn:disabled{--c:var(--line);--s:var(--line2);color:var(--mut)}
+.btn:disabled:active{transform:none;box-shadow:0 5px 0 var(--s)}
+.btn.alt{--c:var(--card);--s:var(--line2);color:var(--ok-ink);border:2px solid var(--line2)}
+.btn.red{--c:var(--red);--s:var(--red-d)}
+.btn.nudge{animation:nudge .45s ease}
+@keyframes nudge{35%{transform:scale(1.05)}70%{transform:scale(.97)}}
+.btn.gold{--c:var(--gold);--s:var(--gold-d);color:#3b2a00}
+.sq{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:14px;background:var(--card);border:2px solid var(--line);border-bottom-width:4px;font-size:18px;color:var(--ink);transition:transform .08s}
+.sq:active{transform:translateY(2px);border-bottom-width:2px}
+.card{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:24px;padding:18px}
+
+/* home header */
+.hd{position:relative;background:var(--head);color:#fff;padding:calc(env(safe-area-inset-top) + 16px) 18px 76px;border-radius:0 0 36px 36px;overflow:hidden}
+.hd::before{content:"";position:absolute;inset:0;background:var(--pat) 0 0/62px 62px;opacity:.11;pointer-events:none}
+.hd>*{position:relative}
+.brand{display:flex;align-items:center;gap:11px}
+.logo{width:42px;height:42px;background:#fff;color:var(--head);display:grid;place-items:center;font-family:var(--fa);font-size:21px;line-height:1;padding-bottom:6px;direction:rtl}
+.brand h1{font-family:var(--fh);font-size:21px;line-height:1.3;font-weight:700}
+.greet{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
+.greet p{font-size:15px;opacity:.92}
+.pills{display:flex;gap:8px}
+.stat{display:flex;align-items:center;gap:6px;background:rgba(0,0,0,.2);border-radius:99px;padding:5px 13px 5px 10px;font-family:var(--fh);font-weight:700;font-size:15px;white-space:nowrap}
+.stat .ic{color:var(--gold);font-size:17px}
+
+.wrap{padding:0 16px 108px}
+.hero{position:relative;margin-top:-58px;box-shadow:0 14px 30px -18px rgba(5,70,45,.55)}
+.hero .top{display:flex;align-items:center;gap:14px}
+.pct{font-family:var(--fh);font-weight:700;font-size:38px;line-height:1.15;color:var(--pri);white-space:nowrap}
+.hero .top p{font-size:14.5px;line-height:1.4;color:var(--mut)}
+.hero .top p b{display:block;color:var(--ink);font-size:16px}
+.cells{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin:14px 0 12px;direction:ltr}
+.cells i{aspect-ratio:1;border-radius:3px;background:var(--line)}
+.cells i.on{background:var(--pri);box-shadow:inset 0 -2px 0 var(--pri-d)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fact{background:var(--bg);border-radius:14px;padding:8px 12px;font-size:13px;color:var(--mut)}
+.fact b{display:block;font-family:var(--fh);font-size:19px;color:var(--ink);line-height:1.3}
+
+.sec{font-family:var(--fh);font-weight:700;font-size:19px;margin:24px 2px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sec small{font-family:var(--fb);font-weight:600;font-size:13px;color:var(--mut)}
+.tasks{padding:6px 16px}
+.task{display:flex;align-items:center;gap:13px;padding:11px 0}
+.task+.task{border-top:2px dashed var(--line)}
+.tile{width:40px;height:40px;flex:none;border-radius:13px;display:grid;place-items:center;font-size:18px;background:var(--gold-l);color:var(--gold-d)}
+.task.done .tile{background:var(--pri);color:#fff}
+.task .t{flex:1;min-width:0}
+.task .t span{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;gap:8px}
+.bar{display:block;height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:5px}
+.bar u{display:block;height:100%;border-radius:99px;background:var(--pri);box-shadow:inset 0 3px 0 rgba(255,255,255,.28);transition:width .5s cubic-bezier(.3,1.3,.5,1)}
+.task:not(.done) .bar u{background:var(--gold)}
+
+.cont{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--pri);color:#fff;border-radius:24px;padding:16px 18px;box-shadow:0 6px 0 var(--pri-d);margin:22px 0 6px;transition:transform .08s,box-shadow .08s}
+.cont:active{transform:translateY(6px);box-shadow:0 0 0 var(--pri-d)}
+.cont .go{width:52px;height:52px;flex:none;border-radius:50%;background:#fff;color:var(--pri);display:grid;place-items:center;font-size:21px}
+.cont .t{flex:1;min-width:0}
+.cont .t small{display:block;font-size:13.5px;opacity:.9}
+.cont .t b{display:block;font-family:var(--fh);font-size:19px;line-height:1.35}
+
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:0 14px;color:var(--mut)}
+.search input{flex:1;min-width:0;height:48px;color:var(--ink)}
+.search:focus-within{border-color:var(--pri)}
+.search input:focus-visible{outline:none}   /* বাক্সের সবুজ বর্ডারই ফোকাস বোঝায়, ভেতরে আলাদা ঘর আসবে না */
+.chips{display:flex;gap:8px;margin:10px 0}
+.chip{padding:5px 15px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:14px;color:var(--mut)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.list{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:24px;overflow:hidden}
+.row{display:flex;align-items:center;gap:13px;width:100%;text-align:left;padding:12px 14px;border-bottom:1.5px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row:active{background:var(--pri-l)}
+.row .t{flex:1;min-width:0}
+.row .t b{display:block;font-size:16px;line-height:1.4}
+.row .t small{display:block;font-size:12.5px;color:var(--mut)}
+.row .nm{font-size:23px;line-height:1.7;white-space:nowrap}
+.row .end{width:18px;font-size:15px;color:var(--mut);display:grid;place-items:center}
+.row.off .num{background:var(--bg);color:var(--mut)}
+.row.off .t b,.row.off .nm{color:var(--mut)}
+.row .bar{height:5px;max-width:130px}
+.empty{text-align:center;padding:26px 18px;color:var(--mut)}
+
+/* bottom navigation */
+.nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:520px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:2px solid var(--line);border-radius:24px 24px 0 0;padding:8px 8px calc(env(safe-area-inset-bottom) + 8px);z-index:20}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:12px;font-weight:600;color:var(--mut);position:relative}
+.nav button span{width:52px;height:30px;border-radius:12px;display:grid;place-items:center;font-size:18px;transition:background .2s}
+.nav button.on{color:var(--ok-ink)}
+.nav button.on span{background:var(--pri-l);color:var(--pri)}
+.badge{position:absolute;top:-3px;left:calc(50% + 10px);min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:var(--red);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;border:2px solid var(--card)}
+
+/* top bar of inner screens */
+.top-bar{position:sticky;top:0;z-index:15;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top) + 10px) 16px 8px;background:var(--bg)}
+.top-bar h2{flex:1;min-width:0;font-family:var(--fh);font-size:20px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:2px 16px 14px;padding:5px;background:var(--line);border-radius:18px}
+.seg.two{grid-template-columns:1fr 1fr;margin:0 0 14px}
+.seg button{height:40px;border-radius:14px;font-weight:700;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:7px}
+.seg button.on{background:var(--card);color:var(--ok-ink);box-shadow:0 3px 0 var(--line2)}
+.page{padding:0 16px 40px}
+
+/* mushaf-style surah title */
+.frame{position:relative;margin:4px 0 16px;padding:5px;border:2px solid var(--gold);border-radius:22px;background:var(--card);text-align:center}
+.frame>div{border:1.5px dashed var(--gold);border-radius:17px;padding:8px 10px 10px}
+.frame .ar{font-size:30px;line-height:1.9;color:var(--ok-ink)}
+.frame p{font-size:13px;color:var(--mut)}
+.frame::before,.frame::after{content:"";position:absolute;top:50%;width:26px;height:26px;margin-top:-13px;background:var(--gold);clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.frame::before{left:-13px}.frame::after{right:-13px}
+.bsm{text-align:center;font-size:28px;margin:0 0 14px}
+
+.ay{padding:14px 14px 16px;margin-bottom:16px}
+.ay-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mark{display:flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:99px;border:2px solid var(--line);font-weight:700;font-size:13.5px;color:var(--mut)}
+.mark.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.ay .txt{font-size:calc(33px * var(--fs));line-height:2.25;text-align:center;margin:8px 0 4px}
+.pron{color:var(--teal);font-weight:600;text-align:center;font-size:15.5px}
+.tran{text-align:center;margin-top:8px;padding-top:9px;border-top:2px dashed var(--line);font-size:16px}
+.words{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:8px;margin-top:14px}
+.wd{direction:ltr;display:flex;flex-direction:column;align-items:center;min-width:76px;max-width:100%;padding:4px 11px 8px;border-radius:16px;background:var(--bg);border:2px solid var(--line);border-bottom-width:4px;transition:transform .08s}
+.wd:active{transform:translateY(2px);border-bottom-width:2px}
+.wd .ar{font-size:calc(28px * var(--fs));line-height:1.9}
+.wd small{font-size:12.5px;line-height:1.35;color:var(--mut);font-weight:600;text-align:center}
+.wd small.p{color:var(--teal)}
+.wd.got{background:var(--pri-l);border-color:var(--line2)}
+.note{font-size:12.5px;color:var(--mut);text-align:center;margin:6px 0 14px}
+.pager{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.pager .btn{font-size:15px;min-height:44px}
+.pager span{white-space:nowrap;font-weight:700;font-size:14px}
+
+/* lesson path */
+.path{display:flex;flex-direction:column;align-items:center;padding:14px 0 30px}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;width:150px;transform:translateX(var(--x))}
+.stone{position:relative;width:86px;height:92px;display:block;transition:transform .08s}
+.stone::before,.stone::after{content:"";position:absolute;left:0;top:0;width:86px;height:86px;clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.stone::before{top:7px;background:var(--s,var(--line2))}
+.stone::after{background:var(--c,var(--line))}
+.stone span{position:absolute;left:0;top:0;width:86px;height:86px;z-index:1;display:grid;place-items:center;font-size:30px;color:var(--mut)}
+.stone:active{transform:translateY(5px)}
+.node.done .stone{--c:var(--gold);--s:var(--gold-d)}
+.node.done .stone span{color:#fff}
+.node.now .stone{--c:var(--pri);--s:var(--pri-d)}
+.node.now .stone span{color:#fff}
+.node b{font-family:var(--fh);font-size:15px;margin-top:2px;line-height:1.3}
+.node small{font-size:12.5px;color:var(--mut)}
+.stars{display:flex;gap:3px;justify-content:center;font-size:15px;color:var(--line2);height:19px}
+.stars .on{color:var(--gold)}
+.trail{display:flex;flex-direction:column;gap:6px;margin:7px 0;transform:translateX(var(--x))}
+.trail i{width:8px;height:8px;border-radius:50%;background:var(--line2)}
+.bubble{position:absolute;top:-28px;z-index:2;background:var(--card);border:2px solid var(--line2);border-radius:12px;padding:1px 14px;font-family:var(--fh);font-weight:700;color:var(--pri);font-size:14px;animation:hop 1.3s ease-in-out infinite}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-6px;width:9px;height:9px;margin-left:-5px;background:var(--card);border:solid var(--line2);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@keyframes hop{50%{transform:translateY(-6px)}}
+
+/* test levels */
+.lv{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin-bottom:14px;transition:transform .08s}
+.lv:active{transform:translateY(3px);border-bottom-width:2px}
+.lv .tile{width:52px;height:52px;border-radius:16px;font-size:24px}
+.lv .t{flex:1;min-width:0}
+.lv .t b{display:block;font-family:var(--fh);font-size:18px}
+.lv .t small{display:block;color:var(--mut);font-size:13.5px;line-height:1.4}
+.score{font-family:var(--fh);font-weight:700;font-size:15px;color:var(--ok-ink);text-align:right;white-space:nowrap}
+.score small{display:block;font-family:var(--fb);font-weight:500;font-size:11px;color:var(--mut)}
+
+/* lesson / quiz player */
+.run{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+.run-top{display:flex;align-items:center;gap:14px;padding:calc(env(safe-area-inset-top) + 12px) 16px 6px}
+.run-top .bar{flex:1;height:16px;margin:0}
+.run-top .bar u{background:var(--pri)}
+.run-top em{font-style:normal;font-weight:700;color:var(--mut);font-size:14px;white-space:nowrap}
+.stage{flex:1;display:flex;flex-direction:column;padding:12px 18px 8px;animation:in .28s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes in{from{opacity:0;transform:translateX(28px)}}
+.stage.back{animation-name:inb}
+@keyframes inb{from{opacity:0;transform:translateX(-28px)}}
+html.locked,html.locked body{overflow:hidden;height:100%;min-height:0}
+html.locked #app{min-height:0}
+.run.lock{position:fixed;top:0;bottom:0;left:0;right:0;max-width:520px;margin:0 auto;min-height:0;overflow:hidden}
+.run.lock .run-top,.run.lock #foot{flex:none}
+.run.lock .stage{min-height:0;overflow:hidden}
+.fit{display:flex;flex-direction:column;width:100%;flex:1 0 auto;transform-origin:top center}
+.tall{overflow-y:auto!important;touch-action:pan-y;overscroll-behavior:contain}
+.foot{padding:10px 18px calc(env(safe-area-inset-bottom) + 16px)}
+.foot .btn+.btn{margin-top:8px}
+.flash>.fit,.slide>.fit{flex:none;margin:auto 0;align-items:center}
+.flash{flex:1 1 0;min-height:0;overflow:hidden;touch-action:none;display:flex;flex-direction:column;text-align:center;width:100%;border:2px solid var(--line2);border-bottom:8px solid var(--pri);border-radius:30px;background:var(--card);padding:16px 16px;cursor:pointer}
+.face{width:100%;display:flex;flex-direction:column;align-items:center}
+.foot.two{display:flex;gap:10px}
+.foot.two .btn+.btn{margin-top:0}
+.foot.two .prev{width:auto;flex:none;padding:10px 18px 10px 14px}
+.btn.alt:disabled{opacity:.45}
+.hint{flex:none;text-align:center;color:var(--mut);font-size:14px;padding:12px 0 2px}
+
+/* word detail (flashcard and sheet) */
+.w-ar{font-size:62px;line-height:1.85;max-width:100%}
+.w-pr{display:inline-block;background:var(--bg);border-radius:99px;padding:5px 20px;font-weight:600;color:var(--teal);font-size:17px}
+.w-hr{width:100%;height:2px;background:var(--line);margin:16px 0 10px}
+.w-lbl{font-size:13px;color:var(--mut)}
+.w-mn{font-family:var(--fh);font-weight:700;font-size:27px;line-height:1.4;color:var(--pri)}
+.w-more{display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;padding:8px 12px 9px 14px;border-radius:18px;border:2px solid var(--gold);border-bottom-width:4px;background:var(--gold-l);text-align:left}
+.w-more>span{flex:1;min-width:0}
+.w-more small{display:block;font-size:12px;line-height:1.45;color:var(--mut)}
+.w-more b{display:block;font-size:16px;line-height:1.45;color:var(--ink)}
+.w-note{margin-top:10px;font-size:13.5px;line-height:1.55;color:var(--mut)}
+.w-more-h{display:flex;flex-direction:column;align-items:center;margin-bottom:8px}
+.w-more-h .ar{font-size:36px;line-height:1.7}
+.sense{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:7px 0;border-top:2px dashed var(--line)}
+.sense .t{flex:1;min-width:0}
+.sense b{display:block;font-size:16.5px;line-height:1.4;color:var(--pri)}
+.sense small{display:block;font-size:12.5px;line-height:1.45;color:var(--mut)}
+.sense>.ar{max-width:48%;font-size:22px;line-height:1.85;text-align:right}
+.w-back{display:flex;align-items:center;gap:7px;margin-top:10px;padding:6px 18px 6px 14px;border-radius:99px;border:2px solid var(--line2);font-weight:600;font-size:14px;color:var(--ok-ink)}
+.w-cnt{margin-top:12px;background:var(--pri-l);color:var(--ok-ink);border-radius:18px;padding:8px 18px;font-weight:700;font-size:15px;line-height:1.5}
+.w-cnt .ar{font-size:21px;line-height:1.5;display:inline-block;vertical-align:middle}
+.w-cnt small{display:block;font-weight:500;font-size:12.5px;opacity:.85}
+.w-parts{display:flex;direction:rtl;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.w-parts div{direction:ltr;border:2px dashed var(--line2);border-radius:14px;padding:0 12px 5px;font-size:12.5px;color:var(--mut);font-weight:600;line-height:1.35}
+.w-parts .ar{display:block;font-size:22px;line-height:1.8;color:var(--ink)}
+.w-root{text-wrap:balance;margin-top:12px;font-size:13.5px;color:var(--mut);line-height:1.6}
+.w-root .ar{display:inline-block;font-size:19px;line-height:1.4;color:var(--ink);vertical-align:middle}
+
+/* questions */
+.qcard{flex:1;display:flex;flex-direction:column;text-align:center;background:var(--card);border:2px solid var(--line);border-bottom-width:6px;border-radius:28px;padding:14px 14px 8px;margin-bottom:14px}
+.q-title{font-family:var(--fh);font-weight:700;font-size:19px;line-height:1.4;margin-bottom:4px}
+.fit>.q-title{text-align:center}
+.q-mid{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:6px 0 10px}
+.q-ar{font-size:62px;line-height:1.9}
+.q-ay{font-size:33px;line-height:2.3}
+.q-ay mark{background:var(--gold-l);color:var(--gold-d);border-radius:10px;padding:0 6px}
+.q-ay .gap{display:inline-block;width:86px;height:1.1em;border-bottom:4px solid var(--gold);vertical-align:middle}
+.q-mn{font-family:var(--fh);font-weight:700;font-size:28px;line-height:1.45;color:var(--pri)}
+.q-sub{color:var(--mut);font-size:15px}
+.opts{display:grid;gap:11px}
+.opts.grid{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;justify-content:center;min-height:56px;padding:7px 12px;border-radius:18px;background:var(--card);border:2px solid var(--line);border-bottom-width:5px;font-weight:600;font-size:17px;line-height:1.4;text-align:center;transition:transform .08s,background .15s,border-color .15s}
+.opt .ar{font-size:32px;line-height:1.9}
+.opts:not(.grid) .opt{justify-content:flex-start;gap:12px;text-align:left;padding:7px 14px}
+.opt .tx{flex:1;min-width:0}
+.mk{position:relative;width:24px;height:24px;flex:none;border-radius:50%;border:2px solid var(--line2);background:var(--card)}
+.opt.sel .mk{border:7px solid #2a9fd6}
+.opt.ok .mk{border-color:var(--pri);background:var(--pri)}
+.opt.ok .mk::after{content:"";position:absolute;left:5px;top:5px;width:10px;height:6px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.opt.no .mk{border-color:var(--red);background:var(--red)}
+.opt.no .mk::before,.opt.no .mk::after{content:"";position:absolute;left:4px;top:8.5px;width:12px;height:3px;border-radius:2px;background:#fff;transform:rotate(45deg)}
+.opt.no .mk::after{transform:rotate(-45deg)}
+.opt:active:not(:disabled){transform:translateY(3px);border-bottom-width:2px}
+.opt.sel{border-color:#2a9fd6;background:rgba(42,159,214,.12)}
+.opt.ok{border-color:var(--pri);background:var(--pri-l);color:var(--ok-ink)}
+.opt.no{border-color:var(--red);background:var(--red-l);color:var(--red-ink);animation:shake .35s}
+.opt.gone{opacity:.35;transform:scale(.97)}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:11px;direction:ltr}
+.pairs>div{display:grid;gap:11px;grid-auto-rows:1fr}
+.pairs .opt{font-size:15px}
+.line{display:flex;flex-wrap:wrap;direction:rtl;gap:8px;align-content:flex-start;min-height:132px;padding:6px 0;background:repeating-linear-gradient(transparent 0 64px,var(--line) 64px 66px);margin-bottom:16px}
+.bank{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:8px}
+.tok{height:58px;padding:0 14px;border-radius:15px;background:var(--card);border:2px solid var(--line);border-bottom-width:5px}
+.tok .ar{font-size:28px;line-height:1.8;display:block}
+.tok:disabled{color:transparent;background:var(--line);border-color:var(--line)}
+
+.fb{padding:16px 18px calc(env(safe-area-inset-bottom) + 16px);border-radius:28px 28px 0 0;background:var(--pri-l);color:var(--ok-ink);animation:up .28s cubic-bezier(.2,.9,.3,1.25)}
+.fb.bad{background:var(--red-l);color:var(--red-ink)}
+@keyframes up{from{transform:translateY(100%)}}
+.fb h3{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-size:21px}
+.fb h3 .ic{width:30px;height:30px}
+.fb p{font-size:15px;margin:2px 0 12px;font-weight:600}
+.fb p .ar{font-size:22px;line-height:1.8}
+
+/* result */
+.res{text-align:center;justify-content:center;align-items:stretch;overflow:hidden;position:relative}
+.big-stars{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin-bottom:6px}
+.big-stars .ic{width:66px;height:66px;color:var(--line2);animation:pop .5s cubic-bezier(.2,.8,.3,1.6) both}
+.big-stars .ic:nth-child(2){width:92px;height:92px;animation-delay:.15s;margin-bottom:10px}
+.big-stars .ic:nth-child(3){animation-delay:.3s}
+.big-stars .ic.on{color:var(--gold)}
+@keyframes pop{from{transform:scale(0) rotate(-40deg)}}
+.res h2{font-family:var(--fh);font-size:28px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.tiles div{border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;background:var(--card);padding:10px 4px;font-size:12.5px;color:var(--mut)}
+.tiles b{display:block;font-family:var(--fh);font-size:23px;color:var(--pri);line-height:1.3}
+.miss{text-align:left;margin-bottom:8px}
+.miss div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:0 14px;margin-bottom:8px;font-weight:600}
+.miss .ar{font-size:27px}
+.conf{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.conf i{position:absolute;top:-16px;width:9px;height:14px;border-radius:2px;animation:fall 2.6s linear both}
+@keyframes fall{to{transform:translateY(110vh) rotate(620deg)}}
+
+/* review, notebook, settings */
+.page-h{padding:calc(env(safe-area-inset-top) + 20px) 18px 8px}
+.page-h h2{font-family:var(--fh);font-size:27px}
+.page-h p{color:var(--mut);font-size:14.5px}
+.due{text-align:center;padding:24px 18px}
+.due .big{width:112px;height:112px;margin:0 auto 12px;display:grid;place-items:center;background:var(--pri);color:#fff;font-size:46px}
+.due h3{font-family:var(--fh);font-size:20px;margin-bottom:4px}
+.due p{color:var(--mut);margin-bottom:18px;font-size:14.5px}
+.boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.boxes div{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;text-align:center;padding:10px 4px;font-size:13px;color:var(--mut)}
+.boxes b{display:block;font-family:var(--fh);font-size:23px;color:var(--ink)}
+.log{display:flex;align-items:center;gap:12px;padding:11px 14px;border-bottom:1.5px solid var(--line)}
+.log:last-child{border-bottom:0}
+.log .t{flex:1;min-width:0}
+.log .t b{display:block;font-size:15px}
+.log .t small{color:var(--mut);font-size:12.5px}
+.wl{display:flex;align-items:center;gap:12px;padding:6px 14px;border-bottom:1.5px solid var(--line)}
+.wl:last-child{border-bottom:0}
+.wl .t{flex:1;min-width:0;line-height:1.4}
+.wl .t b{display:block;font-size:15px}
+.wl .t small{color:var(--mut);font-size:12.5px}
+.wl .ar{font-size:28px}
+.set{display:flex;align-items:center;gap:13px;width:100%;text-align:left;padding:13px 14px;border-bottom:1.5px solid var(--line);font-weight:600;min-height:64px}
+.set:last-child{border-bottom:0}
+.set .t{flex:1;min-width:0;line-height:1.4}
+.set .t small{display:block;color:var(--mut);font-weight:500;font-size:12.5px}
+.sw{width:52px;height:30px;flex:none;border-radius:99px;background:var(--line2);position:relative;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.3);transition:transform .2s cubic-bezier(.3,1.4,.6,1)}
+[aria-checked=true] .sw{background:var(--pri)}
+[aria-checked=true] .sw::after{transform:translateX(22px)}
+.step{display:flex;gap:8px}
+.step .sq{width:40px;height:40px}
+.preview{text-align:center;font-size:calc(33px * var(--fs));padding:4px 10px;border-bottom:1.5px solid var(--line)}
+.about{font-size:13px;color:var(--mut);line-height:1.7;margin-top:18px}
+
+/* sheet, confirm box, toast */
+.veil{position:fixed;inset:0;background:rgba(4,22,15,.55);z-index:40;display:flex;align-items:flex-end;justify-content:center;animation:fade .2s;touch-action:none}
+@keyframes fade{from{opacity:0}}
+.sheet{width:100%;max-width:520px;height:min(660px,94%);display:flex;flex-direction:column;overflow:hidden;touch-action:none;background:var(--card);border-radius:32px 32px 0 0;padding:10px 18px calc(env(safe-area-inset-bottom) + 18px);text-align:center;animation:up .3s cubic-bezier(.2,.9,.3,1.15)}
+.grab{width:46px;height:5px;border-radius:9px;background:var(--line2);margin:0 auto 6px}
+.sheet-h{display:flex;justify-content:space-between;align-items:center}
+/* margins keep the slide clear of the sheet's padding while it moves */
+.sheet-view{flex:1 1 0;min-height:0;display:flex;flex-direction:column;overflow:hidden;margin:0 -18px;touch-action:none}
+.slide{flex:1 1 0;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:0 18px}
+.slide.from-r{animation:fromr .26s cubic-bezier(.2,.9,.3,1)}
+.slide.from-l{animation:froml .26s cubic-bezier(.2,.9,.3,1)}
+@keyframes fromr{from{opacity:0;transform:translateX(70px)}}
+@keyframes froml{from{opacity:0;transform:translateX(-70px)}}
+.grab,.sheet-h,.sheet-nav{flex:none}
+.sheet-nav{display:flex;gap:10px;margin-top:12px}
+.sheet-nav .btn{font-size:15px;min-height:46px}
+.dialog{align-self:center;width:calc(100% - 44px);max-width:360px;background:var(--card);border-radius:28px;padding:22px 20px;text-align:center;animation:pop2 .25s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes pop2{from{transform:scale(.8);opacity:0}}
+.dialog h3{font-family:var(--fh);font-size:21px;margin-bottom:6px}
+.dialog p{color:var(--mut);margin-bottom:18px;font-size:15px}
+.dialog .btn+.btn{margin-top:8px}
+.toast{position:fixed;left:0;top:50%;z-index:60;display:flex;align-items:center;gap:9px;max-width:80vw;padding:9px 16px 9px 12px;border-radius:0 99px 99px 0;background:var(--ink);color:var(--card);font-weight:600;font-size:14px;line-height:1.35;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transform:translate(-110%,-50%);visibility:hidden;transition:transform .38s cubic-bezier(.2,.9,.3,1.25),visibility .38s;pointer-events:none}
+.toast.on{transform:translate(0,-50%);visibility:visible}
+.toast.no{background:var(--red);color:#fff}
+.toast.ok{background:var(--pri);color:#fff}
+.toast .ic{font-size:17px}
+.loading{padding:80px 20px;text-align:center;color:var(--mut)}
+.spin{width:44px;height:44px;margin:0 auto 12px;border-radius:50%;border:5px solid var(--line);border-top-color:var(--pri);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* opening animation */
+#ld{position:fixed;inset:0;z-index:100;background:#0e8f5e;transition:opacity .35s}
+#ld canvas{display:block;width:100%;height:100%}
+#ld.out{opacity:0;pointer-events:none}
+
+@media (min-width:521px){.hd{border-radius:0 0 36px 36px}}
+@media (max-width:350px){.brand h1{font-size:18px}.opts.grid{grid-template-columns:1fr}.pct{font-size:30px}.greet p{font-size:13px;white-space:nowrap}.stat{font-size:13px;padding:4px 10px 4px 8px}.pills{gap:5px}}
+@media (max-height:660px){.w-more{margin-top:8px;padding:5px 10px 6px}.w-note{margin-top:6px}.qcard{padding:8px 10px 4px;margin-bottom:10px}.q-title{font-size:17px}.w-ar{font-size:42px;line-height:1.7}.w-hr{margin:8px 0 4px}.w-cnt{margin-top:8px;padding:6px 12px}.w-parts{margin-top:8px}.flash{padding:8px 12px}.flash+.hint{display:none}.stage{padding-top:6px}.w-pr{padding:2px 16px}.w-mn{font-size:24px}.q-ar{font-size:44px}.big-stars .ic{width:48px;height:48px}.big-stars .ic:nth-child(2){width:66px;height:66px}}
+/* খুব ছোট পর্দা: প্রশ্ন, উত্তর আর ফলের অংশ এক পর্দাতেই থাকে */
+@media (max-height:520px){
+.run-top{padding-top:calc(env(safe-area-inset-top) + 6px);padding-bottom:2px}
+.qcard{padding:3px 8px 0;margin-bottom:7px;border-bottom-width:4px;border-radius:18px}
+.qcard .q-title{font-size:14px;margin-bottom:0}.qcard .q-mid{padding:0 0 3px}.qcard .q-sub{font-size:12.5px}
+.qcard .q-ar{font-size:30px;line-height:1.6}.qcard .q-ay{font-size:22px;line-height:2}.qcard .q-mn{font-size:19px}.qcard .w-pr{font-size:12.5px;line-height:1.4;padding:0 10px}
+.opts{gap:6px}.opts .opt,.opts:not(.grid) .opt{min-height:36px;padding:2px 10px;font-size:13.5px;line-height:1.3;border-radius:13px;border-bottom-width:3px}.opts .opt .ar{font-size:22px;line-height:1.6}
+.mk{width:20px;height:20px}.opt.sel .mk{border-width:6px}.opt.ok .mk::after{left:3px;top:4px}.opt.no .mk::before,.opt.no .mk::after{left:2px;top:6.5px}
+.fb{padding:7px 14px 8px;border-radius:18px 18px 0 0}.fb h3{font-size:16px}.fb h3 .ic{width:21px;height:21px}.fb p{font-size:12.5px;margin:0 0 5px}.fb p .ar{font-size:17px;line-height:1.6}.fb .btn{min-height:40px;padding:5px 12px;font-size:15px}
+.foot{padding:6px 14px 8px}.foot .btn{min-height:42px;padding:5px 12px;font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}.conf{display:none}}
+.ic-back{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 4.5 7.5 12l7.5 7.5' stroke-width='3.2'/%3E%3C/svg%3E")}.ic-chev{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7' stroke-width='3'/%3E%3C/svg%3E")}.ic-x{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18' stroke-width='3.2'/%3E%3C/svg%3E")}.ic-check{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12.8l5 5L19.5 7' stroke-width='3.4'/%3E%3C/svg%3E")}.ic-ok{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11' fill='black' stroke='none' opacity='.22'/%3E%3Cpath d='M6.5 12.4l3.8 3.8 7.2-7.6' stroke-width='3'/%3E%3C/svg%3E")}.ic-no{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11' fill='black' stroke='none' opacity='.22'/%3E%3Cpath d='M8 8l8 8M16 8l-8 8' stroke-width='3'/%3E%3C/svg%3E")}.ic-home{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 10.6 12 3.5l8.500 7.100V19a2 2 0 0 1-2 2H15v-6H9v6H5.500a2 2 0 0 1-2-2z' fill='black' stroke-width='1.6'/%3E%3C/svg%3E")}.ic-repeat{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11a7 7 0 0 1 7-7h6M14.5 1l3.500 3-3.500 3.500M20 13a7 7 0 0 1-7 7H7M9.500 23 6 20l3.500-3.500' stroke-width='2.4'/%3E%3C/svg%3E")}.ic-book{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.500C10 4.500 6.500 4 2.500 4.500v14c4-.5 7.500 0 9.500 2 2-2 5.500-2.500 9.500-2v-14C17.500 4 14 4.500 12 6.500zM12 6.500v14' stroke-width='2.200'/%3E%3C/svg%3E")}.ic-gear{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='3.200' stroke-width='2.400'/%3E%3Ccircle cx='12' cy='12' r='7.400' stroke-width='2.400'/%3E%3Cpath d='M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M4.600 19.400l2.100-2.100M17.300 6.700l2.100-2.100' stroke-width='3'/%3E%3C/svg%3E")}.ic-search{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10.500' cy='10.500' r='6.500' stroke-width='2.800'/%3E%3Cpath d='M15.500 15.500 21 21' stroke-width='3'/%3E%3C/svg%3E")}.ic-lock{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='10' width='16' height='11' rx='3.500' fill='black' stroke='none'/%3E%3Cpath d='M7.500 10V7.500a4.500 4.500 0 0 1 9 0V10' stroke-width='2.600'/%3E%3C/svg%3E")}.ic-flame{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 1.500c1 4 3 5.500 5 8a8 8 0 0 1 2 5.500 7 7 0 0 1-14 0c0-2.500 1-4.500 2.500-6 .2 1.800 1 3 2.300 3.500C9 9 9.500 4.500 12 1.500z' fill='black' stroke='none'/%3E%3C/svg%3E")}.ic-star{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.200l2.900 6.100 6.600.8-4.900 4.600 1.300 6.600L12 17l-5.900 3.300 1.300-6.600-4.900-4.600 6.600-.8z' fill='black' stroke-width='2'/%3E%3C/svg%3E")}.ic-play{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.500 4.800v14.400L19.500 12z' fill='black' stroke-width='3'/%3E%3C/svg%3E")}.ic-plus{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4.500v15M4.500 12h15' stroke-width='3.400'/%3E%3C/svg%3E")}.ic-minus{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.500 12h15' stroke-width='3.400'/%3E%3C/svg%3E")}.ic-leaf{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20C3 10 9 4 20.500 3.500 21 14 15 20.500 7.500 19.500' stroke-width='2.400'/%3E%3Cpath d='M4 20c3-5 6-8 11-10.500' stroke-width='2.400'/%3E%3C/svg%3E")}.ic-bolt{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13.500 2 4.500 13.500H11L10 22l9.500-12H13z' fill='black' stroke-width='1.800'/%3E%3C/svg%3E")}.ic-trophy{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 3h10v6a5 5 0 0 1-10 0z' fill='black' stroke-width='1.800'/%3E%3Cpath d='M7 5H3.500v1.500A4 4 0 0 0 7.500 10.500M17 5h3.500v1.500a4 4 0 0 1-4 4M12 14v4M7.500 21h9M9 18h6' stroke-width='2.200'/%3E%3C/svg%3E")}.ic-target{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.500' stroke-width='2.400'/%3E%3Ccircle cx='12' cy='12' r='5' stroke-width='2.400'/%3E%3Ccircle cx='12' cy='12' r='1.600' fill='black' stroke='none'/%3E%3C/svg%3E")}.ic-file{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2.500h8L19.500 8v12a1.500 1.500 0 0 1-1.500 1.500H6A1.500 1.500 0 0 1 4.500 20V4A1.500 1.500 0 0 1 6 2.500zM14 2.500V8h5.500M12 11.500v6M9 14.500h6' stroke-width='2.200'/%3E%3C/svg%3E")}.ic-trash{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.500h16M9 6V3.500h6V6M6 6.500 7 21h10l1-14.500M10 10.500v6M14 10.500v6' stroke-width='2.200'/%3E%3C/svg%3E")}.ic-bell{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 16.500V10a6 6 0 0 1 12 0v6.500l2 2H4z' fill='black' stroke-width='1.800'/%3E%3Cpath d='M10 21.500h4' stroke-width='2.400'/%3E%3C/svg%3E")}:root{--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='62' height='62' viewBox='0 0 62 62' fill='none' stroke='white' stroke-width='1.6'%3E%3Cpath d='M31 9l6.400 15.600L53 31l-15.600 6.400L31 53l-6.400-15.600L9 31l15.600-6.400z'/%3E%3Crect x='19' y='19' width='24' height='24'/%3E%3Cpath d='M0 31h9M53 31h9M31 0v9M31 53v9'/%3E%3C/svg%3E")}
+</style>
+</head>
+<body>
+<div id="ld" role="status" aria-label="খোলা হচ্ছে"><canvas></canvas></div>
+<script>
+/* শুরুর অ্যানিমেশন: দেওয়া GIF-এর প্রতিটি ফ্রেম মেপে কোড দিয়ে আঁকা */
+(function () {
+var LD = {"d":[30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,60,30,60,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,60,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,60,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,60,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,60,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30],"f":[[[255.7,0,285.3,0,319.3,0],1,202,[728,220,1,948,11,0.1]],[[287.4,0,322.6,0,345.3,0.4],1,196,[725,221,1]],[[312.2,0,344.6,0.2,328.9,2],0,192,[754,7,0.1,761,211,1]],[[340.1,0.1,327.2,1.5,316.1,4.3],0,372,[179,214,1]],[[325.3,1.2,313.8,4.3,303.7,4.3],1,368,[172,212,1]],[[318.1,2.3,307.3,4.3,298.1,3.4],1,366,[170,3,0.1,173,211,1]],[[304.9,4.3,295.5,3.8,288.4,1.3],1,362,[173,212,1]],[[287.3,3.1,281.6,0.9,281.8,0],1,356,[173,212,1]],[[278.2,1.1,277.4,0,282.1,0],1,352,[173,212,1]],[[273.2,0.1,277,0,285.5,0],1,348,[173,212,1]],[[272.1,0,279.9,0,292.1,0],1,344,[173,212,1]],[[272.8,0,282.3,0,296.3,0],1,342,[173,212,1]],[[279.5,0,294.6,0,303.7,0],1,336,[173,212,1]],[[283.3,0,300.3,0,298.4,0],1,334,[173,212,1]],[[298.8,0,291,0,287.6,0],1,328,[173,212,1]],[[288.1,0,283.9,0,284.2,0],1,324.2,[173,212,1]],[[283.7,0,281.5,0,283.7,0],1,322.2,[173,212,1]],[[277.6,0,279.1,0,285,0],1,318.2,[173,212,1]],[[275.7,0,279,0,286.8,0],1,316.2,[173,212,1]],[[274.2,0,281.2,0,280.5,0],1,312.2,[173,212,1]],[[277,0,274.3,0,276.2,0],1,306.2,[173,212,1]],[[268.3,0,271.1,0,271.1,0],1,300.2,[173,212,1]],[[266.6,0,267.2,0,267.2,0],1,296.2,[173,212,1]],[[263.3,0,263.3,0,263.3,0],1,292.8,[174,211,1]],[[259.3,0,259.3,0,259.3,0],1,288.8,[174,211,1]],[[255.3,0,255.3,0,255.3,0],0,284.8,[177,212,1]],[[253.4,0,253.4,0,253.4,0],0,282.8,[177,212,1]],[[249.3,0,249.3,0,249.3,0],0,278.8,[176,212,1]],[[243.3,0,243.3,0,243.3,0],0,272.8,[174,214,1]],[[239.5,0,239.5,0,239.5,0],1,269,[174,5,0.1,179,212,1]],[[235.5,0,235.5,0,235.5,0],0,265,[168,218,1]],[[231.5,0,231.5,0,231.5,0],1,261,[176,13,0.1,189,212,1]],[[227.6,0,227.5,0,227.6,0],0,257,[153,210,1,363,20,0.9]],[[225.7,0,225.7,0,225.7,0],0,255,[146,210,1,356,14,0.9,370,12,0.5]],[[221.6,0,221.6,0,221.6,0],1,251,[183,7,0.1,190,12,0.5,202,21,0.9,223,212,1]],[[215.7,0,215.7,0,215.7,0],1,245,[192,15,0.1,207,24,0.5,231,43,0.9,274,212,1]],[[211.7,0,211.7,0,211.7,0],1,241,[203,23,0.1,226,39,0.5,265,67,0.9,332,213,1]],[[208.5,0,207.7,0,207.7,0],1,237,[221,37,0.1,258,62,0.5,320,108,0.9,428,213,1]],[[208.4,0,204.2,0,203.7,0],1,233.2,[249,57,0.1,306,99,0.5,405,111,0.9,516,19,0.8,535,212,1]],[[211.4,0,203.4,0,200,0],1,229.5,[294,90,0.1,384,121,0.5,505,13,0.3,518,74,0.9,592,11,0.8,603,212,1]],[[217.6,0,205.8,0,198.6,0],1,225.8,[367,132,0.1,499,78,0.5,577,23,0.3,600,47,0.9,647,212,1]],[[221.6,0,208.1,0,199.1,0],1,223.8,[414,129,0.1,543,76,0.5,619,43,0.9,662,212,1]],[[232.6,0,215.3,0,202.4,0],1,219.8,[527,83,0.1,610,48,0.5,658,26,0.9,684,212,1]],[[254,0,231.2,0,212.9,0],1,214,[622,43,0.1,665,24,0.5,689,13,0.9,702,212,1]],[[272.8,0,246.3,0,224.2,0],1,210,[659,27,0.1,686,15,0.5,701,8,0.9,709,212,1]],[[294.2,0,263.9,0,238.1,0],1,390,[182,217,1,399,9,0.5,408,15,0.1]],[[319.3,0,285.3,0,255.7,0],1,202,[697,19,0.1,716,212,1]],[[347,0.1,309.1,0,275.9,0],0,198,[767,222,1]],[[345.3,0.4,322.6,0,287.4,0],1,196,[709,10,0.1,719,211,1]],[[328.9,2,344.6,0.2,312.2,0],1,192,[713,6,0.1,719,212,1]],[[309.5,4.3,320.1,2.9,334.1,0.5],1,370,[176,213,1]],[[298.1,3.4,307.3,4.3,318.1,2.3],1,366,[176,212,1]],[[288.4,1.3,295.5,3.8,304.9,4.3],0,362,[176,211,1]],[[282.9,0.2,285.1,1.6,293,4.3],0,358,[176,211,1]],[[281.6,0,279.1,0.3,282.4,2],0,354,[176,212,1]],[[283.5,0,276.8,0,275.2,0.5],0,350,[176,212,1]],[[285.5,0,277,0,273.2,0.1],0,348,[176,212,1]],[[292.1,0,279.9,0,272.1,0],0,344,[176,212,1]],[[307.7,0,289.9,0,276.6,0],0,338,[176,212,1]],[[298.4,0,300.3,0,283.3,0],0,334,[176,212,1]],[[290.5,0,295.8,0,293.1,0],0,330.2,[176,212,1]],[[285.5,0,287,0,292.9,0],0,326,[176,212,1]],[[283.7,0,281.5,0,283.7,0],0,322.2,[176,212,1]],[[283.9,0,279.9,0,280.4,0],0,320.2,[176,212,1]],[[286.8,0,279,0,275.7,0],0,316.2,[176,212,1]],[[278.3,0,280.1,0,274.6,0],0,310.2,[176,212,1]],[[276.2,0,274.3,0,277,0],0,306.2,[176,212,1]],[[273.3,0,271.6,0,270.5,0],0,302.8,[176,212,1]],[[269.2,0,269.2,0,267.1,0],0,298.2,[176,212,1]],[[265.3,0,265.3,0,265.3,0],0,294.8,[176,212,1]],[[263.3,0,263.3,0,263.3,0],0,292.8,[176,212,1]],[[259.3,0,259.3,0,259.3,0],0,288.8,[176,212,1]],[[255.4,0,255.4,0,255.4,0],0,285,[177,212,1]],[[249.3,0,249.3,0,249.3,0],1,278.8,[173,213,1]],[[245.4,0,245.4,0,245.4,0],0,275,[176,3,0.3,179,212,1]],[[241.5,0,241.5,0,241.5,0],1,271,[170,215,1]],[[237.6,0,237.6,0,237.6,0],1,267,[167,217,1]],[[233.5,0,233.5,0,233.5,0],1,263,[162,221,1]],[[231.5,0,231.5,0,231.5,0],1,261,[158,210,1,368,14,0.9]],[[227.6,0,227.5,0,227.6,0],0,257,[181,11,0.1,192,11,0.9,203,212,1]],[[221.6,0,221.6,0,221.6,0],0,251,[186,8,0.1,194,13,0.5,207,23,0.9,230,212,1]],[[217.7,0,217.7,0,217.7,0],0,247,[192,12,0.1,204,21,0.5,225,36,0.9,261,212,1]],[[213.6,0,213.6,0,213.6,0],0,243,[202,19,0.1,221,34,0.5,255,57,0.9,312,212,1]],[[209.7,0,209.7,0,209.8,0],0,239,[217,30,0.1,247,53,0.5,300,91,0.9,391,213,1]],[[205.8,0,205.8,0,208.1,0],0,235.2,[240,49,0.1,289,84,0.5,373,126,0.9,499,11,0.8,510,213,1]],[[203.7,0,204.2,0,208.4,0],0,233.2,[257,61,0.1,318,106,0.5,424,104,0.9,528,35,0.8,563,212,1]],[[199.9,0,203.5,0,211.5,0],0,229.2,[307,97,0.1,404,113,0.5,517,30,0.3,547,67,0.9,614,25,0.8,639,211,1]],[[198.6,0,205.7,0,217.3,0],0,225.8,[380,141,0.1,521,70,0.5,591,33,0.3,624,58,0.9,682,212,1]],[[202.4,0,215.3,0,232.6,0],0,219.8,[554,90,0.1,644,51,0.5,695,28,0.9,723,212,1]],[[208.8,0,225.3,0,246.3,0],0,215.8,[631,56,0.1,687,32,0.5,719,18,0.9,737,212,1]],[[218.1,0,238.3,0,263,0],0,212,[679,36,0.1,715,20,0.5,735,11,0.9,746,212,1]],[[230.6,0,254.4,0,282.8,0],1,392,[121,22,0.1,143,13,0.5,156,7,0.9,163,212,1]],[[238.1,0,263.9,0,294.2,0],1,206,[731,216,1,947,10,0.5,957,17,0.1]],[[255.2,0,284.6,0,318.6,0],1,202,[728,220,1,948,11,0.1]],[[275.9,0,309.1,0,347,0.1],1,382,[157,13,0.1,170,212,1]],[[312.2,0,344.6,0.2,328.9,2],0,192,[754,7,0.1,761,211,1]],[[340.1,0.1,327.2,1.5,316.1,4.3],0,372,[179,214,1]],[[325.7,1.1,314.2,4.3,304,4.3],1,368,[172,212,1]],[[311.9,4,301.2,4.3,292.7,2.2],1,364,[173,212,1]],[[298.9,4.3,290.1,2.7,285.3,0.6],1,360,[173,212,1]],[[293.3,4.3,285.3,1.6,283,0.2],1,358,[173,212,1]],[[287.3,3.1,281.6,0.9,281.8,0],1,356,[173,212,1]],[[275.2,0.5,276.8,0,283.5,0],1,350,[173,212,1]],[[273.2,0.1,277,0,285.5,0],1,348,[173,212,1]],[[272.8,0,282.3,0,296.3,0],1,342,[173,212,1]],[[279.5,0,294.6,0,303.7,0],1,336,[173,212,1]],[[293.1,0,295.8,0,290.5,0],1,330,[173,212,1]],[[288.1,0,283.9,0,284.2,0],1,324.2,[173,212,1]],[[275.7,0,279,0,286.8,0],1,316.2,[173,212,1]],[[274.2,0,281.2,0,280.5,0],1,312.2,[173,212,1]],[[275.7,0,276.9,0,276.9,0],1,308.2,[173,212,1]],[[273.3,0,272.5,0,275.2,0],1,304.2,[173,212,1]],[[270.4,0,271.5,0,273.2,0],1,302.2,[173,212,1]],[[267.1,0,269.2,0,269.2,0],1,298.2,[173,212,1]],[[265.3,0,265.3,0,265.3,0],1,294.8,[173,212,1]],[[259.3,0,259.3,0,259.3,0],1,288.8,[174,211,1]],[[257.3,0,257.3,0,257.3,0],0,286.8,[177,212,1]],[[251.4,0,251.4,0,251.4,0],0,280.8,[176,212,1]],[[247.4,0,247.4,0,247.4,0],1,277,[173,3,0.3,176,211,1]],[[243.5,0,243.5,0,243.5,0],0,273,[174,214,1]],[[241.5,0,241.5,0,241.5,0],0,271,[173,214,1]],[[237.6,0,237.6,0,237.6,0],0,267,[170,217,1]],[[233.5,0,233.5,0,233.5,0],0,263,[165,221,1]],[[227.6,0,227.5,0,227.6,0],0,257,[153,210,1,363,20,0.9]],[[223.6,0,223.6,0,223.6,0],0,253,[138,210,1,348,17,0.9,365,16,0.5]],[[219.7,0,219.7,0,219.7,0],1,249,[185,9,0.1,194,16,0.5,210,26,0.9,236,212,1]],[[215.7,0,215.7,0,215.7,0],1,245,[192,15,0.1,207,24,0.5,231,43,0.9,274,212,1]],[[211.7,0,211.7,0,211.7,0],1,241,[203,23,0.1,226,39,0.5,265,67,0.9,332,212,1]],[[209.8,0,209.7,0,209.7,0],1,239,[211,29,0.1,240,49,0.5,289,86,0.9,375,212,1]],[[208.1,0,205.8,0,205.8,0],1,235.2,[233,46,0.1,279,77,0.5,356,129,0.9,485,212,1]],[[211.4,0,203.4,0,200,0],1,230,[294,90,0.1,384,120,0.5,504,13,0.3,517,72,0.9,589,14,0.8,603,212,1]],[[214.1,0,204.3,0,198.9,0],1,228,[326,114,0.1,440,96,0.5,536,24,0.3,560,68,0.9,628,212,1]],[[221.6,0,208.1,0,199.1,0],1,224.2,[415,127,0.1,542,77,0.5,619,43,0.9,662,212,1]],[[246.3,0,225.3,0,208.8,0],1,216.2,[598,53,0.1,651,30,0.5,681,16,0.9,697,212,1]],[[254.5,0,231.6,0,213.2,0],1,214.2,[624,41,0.1,665,24,0.5,689,13,0.9,702,212,1]],[[272.8,0,246.3,0,224.2,0],1,210.2,[659,27,0.1,686,15,0.5,701,8,0.9,709,212,1]],[[320.1,0,286,0,256.3,0],1,202.2,[697,19,0.1,716,212,1]],[[332.3,0,296.5,0,265.1,0],1,384.2,[179,218,1,397,8,0.1]],[[336.7,1,336.1,0,299.1,0],1,194.8,[711,8,0.1,719,211,1]],[[322.7,3.5,335.6,0.7,325.3,0],1,374.8,[177,215,1]],[[309.5,4.3,320.1,2.9,334.1,0.5],1,370.8,[176,213,1]],[[303.7,4.3,313.8,4.3,325.3,1.2],1,368.8,[176,213,1]],[[292.7,2.2,301.2,4.3,311.9,4],1,364.8,[176,212,1]],[[285.3,0.6,290.1,2.7,298.9,4.3],1,361,[175,212,1]],[[281.6,0,279.1,0.3,282.4,2],0,355,[176,211,1]],[[282.1,0,277.5,0.1,278.5,1.2],0,353,[176,211,1]],[[288.4,0,278,0,272.2,0],0,347,[176,211,1]],[[296.3,0,282.3,0,272.8,0],0,343,[176,211,1]],[[307.7,0,289.9,0,276.6,0],0,339,[176,211,1]],[[303.7,0,294.6,0,279.5,0],0,337,[176,211,1]],[[294.2,0,301.4,0,287.7,0],0,333,[176,211,1]],[[287.6,0,291,0,298.8,0],0,329,[176,211,1]],[[283.7,0,281.5,0,283.7,0],0,323,[176,211,1]],[[285,0,279.1,0,277.6,0],0,319,[176,211,1]],[[283.4,0,279.7,0,274.5,0],0,315,[176,211,1]],[[278.3,0,280.1,0,274.6,0],0,311,[176,211,1]],[[276.8,0,276.7,0,275.8,0],0,309,[176,211,1]],[[275.2,0,272.5,0,273.3,0],0,305,[176,211,1]],[[271.2,0,271.2,0,268.4,0],0,301,[176,211,1]],[[266.6,0,266.6,0,266.6,0],1,296.8,[176,211,1]],[[264.6,0,264.6,0,264.6,0],0,294.8,[176,211,1]],[[258.6,0,258.6,0,258.6,0],0,288.8,[176,212,1]],[[254.7,0,254.7,0,254.7,0],0,284.8,[176,212,1]],[[250.6,0,250.6,0,250.6,0],1,280.8,[174,212,1]],[[244.8,0,244.8,0,244.8,0],0,275,[175,4,0.1,179,212,1]],[[240.8,0,240.8,0,240.8,0],1,271,[170,215,1]],[[234.9,0,234.9,0,234.9,0],1,265,[164,220,1]],[[230.9,0,230.9,0,230.9,0],0,261,[179,7,0.1,186,8,0.9,194,211,1]],[[226.8,0,226.8,0,226.8,0],1,257,[146,211,1,357,12,0.9,369,11,0.5]],[[222.9,0,222.9,0,222.9,0],0,253,[184,7,0.1,191,11,0.5,202,20,0.9,222,211,1]],[[221,0,221,0,221,0],0,251,[186,9,0.1,195,14,0.5,209,24,0.9,233,212,1]],[[217,0,217,0,217,0],0,247,[193,13,0.1,206,23,0.5,229,39,0.9,268,212,1]],[[213,0,213,0,213,0],0,243,[203,21,0.1,224,36,0.5,260,62,0.9,322,212,1]],[[207.1,0,207.1,0,208.3,0],0,237,[231,41,0.1,272,73,0.5,345,123,0.9,468,213,1]],[[205.2,0,205.2,0,208.1,0],0,235,[244,52,0.1,296,89,0.5,385,120,0.9,505,22,0.8,527,213,1]],[[199.5,0,203.6,0,212.2,0],0,229,[315,105,0.1,420,106,0.5,526,35,0.3,561,68,0.9,629,17,0.8,646,212,1]],[[198.7,0,206.5,0,218.8,0],0,225,[397,143,0.1,540,68,0.5,608,28,0.3,636,53,0.9,689,212,1]],[[201,0,212.6,0,228.7,0],0,221,[520,104,0.1,624,59,0.5,683,33,0.9,716,212,1]],[[203.2,0,216.6,0,234.4,0],0,219,[568,84,0.1,652,47,0.5,699,27,0.9,726,211,1]],[[210,0,227,0,248.6,0],0,215,[640,53,0.1,693,29,0.5,722,17,0.9,739,212,1]],[[220.2,0,241,0,266.4,0],0,211,[686,33,0.1,719,18,0.5,737,11,0.9,748,212,1]],[[240.5,0,266.9,0,297.7,0],0,389,[185,216,1,401,10,0.5,411,15,0.1]],[[259.2,0,289.4,0,324.1,0],0,201,[738,20,0.1,758,211,1]],[[279.2,0,313,0,351.5,0.1],1,197,[726,222,1]],[[302.8,0,340.4,0,334.3,1.2],0,193.2,[752,8,0.1,760,212,1]],[[316.2,0,341.7,0.3,326.8,2.4],0,191,[754,6,0.1,760,212,1]],[[340.5,0.2,324.5,1.9,313.6,4.3],0,371,[179,214,1]],[[322.9,1.4,311.7,4.3,302.2,4.3],1,367.2,[170,3,0.1,173,211,1]],[[303,4.3,293.7,3.5,287.4,1.1],1,361.2,[173,212,1]],[[296.8,4.3,288.3,2.3,284.4,0.4],1,359.2,[173,212,1]],[[281.1,1.7,278.5,0.2,281.6,0],1,353.8,[173,212,1]],[[274.5,0.4,276.8,0,284,0],1,349.2,[173,212,1]],[[272.1,0,278.5,0,289.4,0],1,345.8,[173,212,1]],[[272.2,0,280.6,0,293.3,0],1,343.8,[173,212,1]],[[274.8,0,286.9,0,303.3,0],1,339.8,[173,212,1]],[[280.7,0,296.5,0,301.8,0],1,335.8,[173,212,1]],[[294.9,0,294.3,0,289.6,0],1,329.8,[173,212,1]],[[291.3,0,285.9,0,285,0],1,325.8,[173,212,1]],[[282.6,0,280.9,0,283.7,0],1,322,[173,212,1]],[[276.8,0,279,0,285.5,0],1,317.8,[173,212,1]],[[275.2,0,279.2,0,285.8,0],1,315.8,[173,212,1]],[[274.2,0,281.9,0,279.6,0],1,312,[173,212,1]],[[276.3,0,275.9,0,276.5,0],1,308,[173,212,1]],[[269.7,0,271.4,0,272.5,0],1,302,[173,212,1]],[[267.9,0,270.5,0,270.5,0],1,300,[173,212,1]],[[264.7,0,264.7,0,264.7,0],1,294,[173,212,1]],[[258.7,0,258.7,0,258.7,0],1,288,[174,212,1]],[[254.7,0,254.7,0,254.7,0],0,284,[177,212,1]],[[252.8,0,252.8,0,252.8,0],0,282,[176,213,1]],[[248.7,0,248.7,0,248.7,0],0,278,[176,212,1]],[[242.7,0,242.7,0,242.7,0],0,272,[173,215,1]],[[238.9,0,238.9,0,238.9,0],0,268,[171,216,1]],[[234.8,0,234.8,0,234.8,0],0,264,[167,219,1]],[[232.8,0,232.8,0,232.8,0],0,262,[164,221,1]],[[228.9,0,228.9,0,228.9,0],1,258,[177,9,0.1,186,9,0.9,195,212,1]],[[224.9,0,224.9,0,224.9,0],0,254,[144,210,1,354,15,0.9,369,12,0.5]],[[220.9,0,220.9,0,220.9,0],1,250,[184,7,0.1,191,14,0.5,205,23,0.9,228,211,1]],[[214.9,0,214.9,0,214.9,0],1,244.2,[194,16,0.1,210,26,0.5,236,47,0.9,283,212,1]],[[213,0,213,0,213,0],1,242.2,[199,20,0.1,219,33,0.5,252,58,0.9,310,212,1]],[[208.3,0,207.1,0,207.1,0],1,236.5,[225,39,0.1,264,67,0.5,331,116,0.9,447,212,1]],[[212.2,0,203.6,0,199.5,0],1,229,[304,98,0.1,402,112,0.5,514,20,0.3,534,79,0.9,613,212,1]],[[215.2,0,204.7,0,198.7,0],1,227,[339,123,0.1,462,88,0.5,550,25,0.3,575,60,0.9,635,212,1]],[[218.8,0,206.5,0,198.7,0],1,225,[380,133,0.1,513,78,0.5,591,11,0.3,602,50,0.9,652,212,1]],[[228.3,0,212.4,0,200.9,0],1,221,[492,98,0.1,590,56,0.5,646,31,0.9,677,212,1]],[[241.4,0,221.6,0,206.3,0],1,217,[578,61,0.1,639,36,0.5,675,19,0.9,694,212,1]],[[266.4,0,241,0,220.2,0],1,211,[649,31,0.1,680,18,0.5,698,9,0.9,707,212,1]],[[286.7,0,257.7,0,233.1,0],1,207,[675,20,0.1,695,17,0.5,712,212,1]],[[310.1,0,277.4,0,249.2,0],1,203,[692,23,0.1,715,212,1]],[[337.4,0,300.9,0,268.8,0],0,383,[158,14,0.1,172,212,1]],[[351.4,0.1,313,0,279.2,0],0,197,[767,222,1]],[[333.8,1.3,341.3,0.1,303.6,0],1,193,[712,7,0.1,719,212,1]],[[320.7,4.3,332.5,0.9,330.4,0],1,373,[176,215,1]],[[302.2,4.3,311.7,4.3,322.9,1.5],1,367.2,[176,212,1]],[[296.1,2.9,305.1,4.3,315.7,2.8],1,365.2,[176,212,1]],[[284.4,0.4,288.3,2.3,296.8,4.3],0,359.2,[176,211,1]],[[281.7,0,280.7,0.7,285.6,2.7],0,355.2,[176,212,1]],[[284,0,276.8,0,274.5,0.4],0,349.2,[176,212,1]],[[289.4,0,278.5,0,272.1,0],0,345.8,[176,212,1]],[[298.1,0,283.4,0,273.2,0],0,157.5,[764,212,1]],[[301.8,0,296.5,0,280.7,0],0,335.8,[176,212,1]],[[292.8,0,299.3,0,289.5,0],0,331.8,[176,212,1]],[[286.9,0,289.7,0,297,0],0,327.8,[176,212,1]],[[284,0,283,0,286.5,0],0,323.8,[176,212,1]],[[283.7,0,280.9,0,282.6,0],0,322,[176,212,1]],[[285.5,0,279,0,276.8,0],0,317.8,[176,212,1]],[[282.4,0,280.1,0,274.3,0],0,314,[176,212,1]],[[276.5,0,275.9,0,276.3,0],0,308,[176,212,1]],[[276.1,0,273.6,0,275.6,0],0,306,[176,212,1]],[[270.5,0,270.5,0,267.8,0],0,300,[176,212,1]],[[266.6,0,266.6,0,266.6,0],0,296,[176,212,1]],[[264.6,0,264.6,0,264.6,0],0,294,[176,212,1]],[[260.6,0,260.6,0,260.6,0],0,290,[176,212,1]],[[256.7,0,256.7,0,256.7,0],0,286,[177,211,1]],[[252.7,0,252.7,0,252.7,0],1,282,[174,212,1]],[[246.7,0,246.7,0,246.7,0],0,276,[176,3,0.3,179,211,1]],[[242.8,0,242.8,0,242.8,0],1,272,[171,214,1]],[[238.9,0,238.9,0,238.9,0],1,268,[168,216,1]],[[236.8,0,236.8,0,236.8,0],0,266,[177,8,0.1,185,212,1]],[[232.9,0,232.9,0,232.9,0],1,262,[161,221,1]],[[228.9,0,228.9,0,228.9,0],1,258,[152,210,1,362,19,0.9]],[[224.9,0,224.9,0,224.9,0],0,254,[183,5,0.1,188,9,0.5,197,15,0.9,212,212,1]],[[219,0,219,0,219,0],0,248.2,[189,11,0.1,200,18,0.5,218,31,0.9,249,212,1]],[[217.1,0,217.1,0,217.1,0],0,246.2,[193,13,0.1,206,23,0.5,229,38,0.9,267,212,1]],[[211,0,211,0,211,0],0,240.2,[211,26,0.1,237,46,0.5,283,78,0.9,361,213,1]],[[207.1,0,207.1,0,208.3,0],0,236.5,[231,42,0.1,273,71,0.5,344,125,0.9,469,212,1]],[[205.1,0,205.1,0,208.1,0],0,234.8,[246,52,0.1,298,91,0.5,389,117,0.9,506,24,0.8,530,213,1]],[[201.1,0,203.4,0,210.1,0],0,231,[287,82,0.1,369,128,0.5,497,13,0.3,510,68,0.9,578,38,0.8,616,212,1]],[[198.7,0,204.6,0,215,0],0,227,[351,130,0.1,481,81,0.5,562,40,0.3,602,67,0.9,669,212,1]],[[199.4,0,209,0,223,0],0,223,[452,133,0.1,585,76,0.5,661,43,0.9,704,211,1]],[[206.3,0,221.6,0,241.4,0],0,217,[609,66,0.1,675,37,0.5,712,21,0.9,733,212,1]],[[214.7,0,233.7,0,257.1,0],0,213,[666,41,0.1,707,24,0.5,731,13,0.9,744,212,1]],[[226.1,0,248.7,0,275.9,0],1,209,[734,211,1,945,9,0.9,954,14,0.5,968,26,0.1]],[[233.1,0,257.7,0,286.7,0],1,391,[125,21,0.1,146,18,0.5,164,212,1]],[[249.2,0,277.4,0,310.1,0],1,387,[143,13,0.1,156,11,0.5,167,212,1]]]};
+function drawLoader(g,fr){
+  var d=fr[0],r=fr[1]?1:-1,T=fr[2],s=fr[3],R=92,cx=r>0?528:250,x0=r>0?120:680,top=Math.abs(cx-x0),arc=Math.PI*R,i,a,b,u,v;
+  g.fillStyle='#fff';
+  for(i=0;i<3;i++){var rx=21.5+d[i*2+1];g.beginPath();g.ellipse(317.4+i*84.6,d[i*2],rx,461.8/rx,0,0,7);g.fill();}
+  g.strokeStyle='#fff';g.lineWidth=6;g.lineCap='butt';
+  for(i=0;i<s.length;i+=3){
+    a=s[i];b=a+s[i+1];g.globalAlpha=s[i+2];g.beginPath();
+    if(a<top){g.moveTo(x0+r*a,T);g.lineTo(x0+r*Math.min(b,top),T);}
+    u=Math.max(a,top);v=Math.min(b,top+arc);
+    if(v>u){ if(r>0) g.arc(cx,T+R,R,-Math.PI/2+(u-top)/R,-Math.PI/2+(v-top)/R,false); else g.arc(cx,T+R,R,-Math.PI/2-(u-top)/R,-Math.PI/2-(v-top)/R,true); }
+    u=Math.max(a,top+arc);
+    if(b>u){g.moveTo(cx-r*(u-top-arc),T+2*R);g.lineTo(cx-r*(b-top-arc),T+2*R);}
+    g.stroke();
+  }
+  function cap(z,al){var x,y,q;if(z<top){x=x0+r*z;y=T;}else if(z<top+arc){q=(z-top)/R;x=cx+r*R*Math.sin(q);y=T+R-R*Math.cos(q);}else{x=cx-r*(z-top-arc);y=T+2*R;}g.globalAlpha=al;g.beginPath();g.arc(x,y,3,0,7);g.fill();}
+  if(s.length){var n=s.length-3;cap(s[0],s[2]);cap(s[n]+s[n+1],s[n+2]);}
+  g.globalAlpha=1;
+}
+
+var box = document.getElementById('ld');
+try { if (sessionStorage.getItem('qw-opened')) { box.remove(); return; } sessionStorage.setItem('qw-opened', '1'); } catch (e) {}
+var cv = box.firstElementChild, g = cv.getContext && cv.getContext('2d');
+if (!g) { box.remove(); return; }
+var dpr = Math.min(3, window.devicePixelRatio || 1), W = window.innerWidth, H = window.innerHeight;
+var k = Math.min(W / 540, H / 400, 1.3) / 2;     // অর্ধেক আকার
+cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+var at = [], sum = 0;
+LD.d.forEach(function (d) { at.push(sum); sum += d; });
+var END = at[92], start = null, over = false;
+function close() { if (over) return; over = true; box.className = 'out'; setTimeout(function () { box.remove(); }, 380); }
+function paint(i) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
+  g.setTransform(dpr * k, 0, 0, dpr * k, dpr * (W / 2 - 402 * k), dpr * (H / 2 - 300 * k));
+  drawLoader(g, LD.f[i]);
+}
+function tick(ts) {
+  if (over) return;
+  if (start === null) start = ts;
+  var t = ts - start, i = 0;
+  while (i < LD.f.length - 1 && at[i + 1] <= t) i++;
+  paint(i);
+  if (t < END) requestAnimationFrame(tick); else close();
+}
+paint(0);
+box.addEventListener('click', close);
+requestAnimationFrame(tick);
+setTimeout(close, END + 1200);
+})();
+</script>
+<div id="app"></div>
+<div id="layer"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept=".html,text/html" multiple hidden>
+<noscript><p style="padding:40px;text-align:center">অ্যাপটি চালাতে ব্রাউজারের JavaScript চালু করুন।</p></noscript>
+<script>
+/* কুরআন ওয়ার্ডস - অনুবাদ, সংস্করণ ১.২
+   সূরার ফাইল (যেমন 001-al-fatiha.html) এই index.html-এর পাশে রাখলেই চালু হয়।
+   কোনো ইন্টারনেট, সার্ভার বা বাইরের লাইব্রেরি লাগে না। */
+(function () {
+'use strict';
+
+var QURAN_WORDS = 77429, QURAN_AYAHS = 6236;
+var SURAHS = [["al-fatiha","ফাতিহা",7,"الفاتحة"],["al-baqarah","বাকারা",286,"البقرة"],["ali-imran","আলে ইমরান",200,"آل عمران"],["an-nisa","নিসা",176,"النساء"],["al-maidah","মায়িদা",120,"المائدة"],["al-anam","আনআম",165,"الأنعام"],["al-araf","আরাফ",206,"الأعراف"],["al-anfal","আনফাল",75,"الأنفال"],["at-tawbah","তাওবা",129,"التوبة"],["yunus","ইউনুস",109,"يونس"],["hud","হুদ",123,"هود"],["yusuf","ইউসুফ",111,"يوسف"],["ar-rad","রাদ",43,"الرعد"],["ibrahim","ইবরাহিম",52,"إبراهيم"],["al-hijr","হিজর",99,"الحجر"],["an-nahl","নাহল",128,"النحل"],["al-isra","ইসরা",111,"الإسراء"],["al-kahf","কাহফ",110,"الكهف"],["maryam","মারইয়াম",98,"مريم"],["ta-ha","ত্বহা",135,"طه"],["al-anbiya","আম্বিয়া",112,"الأنبياء"],["al-hajj","হজ্জ",78,"الحج"],["al-muminun","মুমিনুন",118,"المؤمنون"],["an-nur","নূর",64,"النور"],["al-furqan","ফুরকান",77,"الفرقان"],["ash-shuara","শুআরা",227,"الشعراء"],["an-naml","নামল",93,"النمل"],["al-qasas","কাসাস",88,"القصص"],["al-ankabut","আনকাবুত",69,"العنكبوت"],["ar-rum","রূম",60,"الروم"],["luqman","লুকমান",34,"لقمان"],["as-sajdah","সাজদাহ",30,"السجدة"],["al-ahzab","আহযাব",73,"الأحزاب"],["saba","সাবা",54,"سبأ"],["fatir","ফাতির",45,"فاطر"],["ya-sin","ইয়াসীন",83,"يس"],["as-saffat","সাফফাত",182,"الصافات"],["sad","সোয়াদ",88,"ص"],["az-zumar","যুমার",75,"الزمر"],["ghafir","গাফির",85,"غافر"],["fussilat","ফুসসিলাত",54,"فصلت"],["ash-shura","শূরা",53,"الشورى"],["az-zukhruf","যুখরুফ",89,"الزخرف"],["ad-dukhan","দুখান",59,"الدخان"],["al-jathiyah","জাসিয়া",37,"الجاثية"],["al-ahqaf","আহকাফ",35,"الأحقاف"],["muhammad","মুহাম্মাদ",38,"محمد"],["al-fath","ফাতহ",29,"الفتح"],["al-hujurat","হুজুরাত",18,"الحجرات"],["qaf","ক্বাফ",45,"ق"],["adh-dhariyat","যারিয়াত",60,"الذاريات"],["at-tur","তূর",49,"الطور"],["an-najm","নাজম",62,"النجم"],["al-qamar","ক্বামার",55,"القمر"],["ar-rahman","রহমান",78,"الرحمن"],["al-waqiah","ওয়াকিয়া",96,"الواقعة"],["al-hadid","হাদীদ",29,"الحديد"],["al-mujadila","মুজাদালা",22,"المجادلة"],["al-hashr","হাশর",24,"الحشر"],["al-mumtahanah","মুমতাহিনা",13,"الممتحنة"],["as-saff","সাফ",14,"الصف"],["al-jumuah","জুমুআ",11,"الجمعة"],["al-munafiqun","মুনাফিকুন",11,"المنافقون"],["at-taghabun","তাগাবুন",18,"التغابن"],["at-talaq","তালাক",12,"الطلاق"],["at-tahrim","তাহরীম",12,"التحريم"],["al-mulk","মুলক",30,"الملك"],["al-qalam","কলম",52,"القلم"],["al-haqqah","হাক্কাহ",52,"الحاقة"],["al-maarij","মাআরিজ",44,"المعارج"],["nuh","নূহ",28,"نوح"],["al-jinn","জিন",28,"الجن"],["al-muzzammil","মুয্যাম্মিল",20,"المزمل"],["al-muddaththir","মুদ্দাসসির",56,"المدثر"],["al-qiyamah","ক্বিয়ামাহ",40,"القيامة"],["al-insan","ইনসান",31,"الإنسان"],["al-mursalat","মুরসালাত",50,"المرسلات"],["an-naba","নাবা",40,"النبأ"],["an-naziat","নাযিয়াত",46,"النازعات"],["abasa","আবাসা",42,"عبس"],["at-takwir","তাকভীর",29,"التكوير"],["al-infitar","ইনফিতার",19,"الانفطار"],["al-mutaffifin","মুতাফফিফীন",36,"المطففين"],["al-inshiqaq","ইনশিকাক",25,"الانشقاق"],["al-buruj","বুরুজ",22,"البروج"],["at-tariq","তারিক",17,"الطارق"],["al-ala","আ'লা",19,"الأعلى"],["al-ghashiyah","গাশিয়া",26,"الغاشية"],["al-fajr","ফাজর",30,"الفجر"],["al-balad","বালাদ",20,"البلد"],["ash-shams","শামস",15,"الشمس"],["al-layl","লাইল",21,"الليل"],["ad-duha","দুহা",11,"الضحى"],["ash-sharh","ইনশিরাহ",8,"الشرح"],["at-tin","তীন",8,"التين"],["al-alaq","আলাক",19,"العلق"],["al-qadr","ক্বদর",5,"القدر"],["al-bayyinah","বাইয়্যিনাহ",8,"البينة"],["az-zalzalah","যিলযাল",8,"الزلزلة"],["al-adiyat","আদিয়াত",11,"العاديات"],["al-qariah","ক্বারিআ",11,"القارعة"],["at-takathur","তাকাসুর",8,"التكاثر"],["al-asr","আসর",3,"العصر"],["al-humazah","হুমাযাহ",9,"الهمزة"],["al-fil","ফীল",5,"الفيل"],["quraysh","কুরাইশ",4,"قريش"],["al-maun","মাউন",7,"الماعون"],["al-kawthar","কাউসার",3,"الكوثر"],["al-kafirun","কাফিরুন",6,"الكافرون"],["an-nasr","নাসর",3,"النصر"],["al-masad","লাহাব",5,"المسد"],["al-ikhlas","ইখলাস",4,"الإخلاص"],["al-falaq","ফালাক",5,"الفلق"],["an-nas","নাস",6,"الناس"]];           // [file slug, বাংলা নাম, আয়াত, عربي]
+var BISMILLAH = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ';
+var GAP = [0, 1, 3, 7, 16, 35];    // ঝালাইয়ের ফাঁক (দিন)
+var LEVELS = [
+  { name: 'সহজ', icon: 'leaf', desc: 'আরবি দেখে অর্থ বলুন', n: 10 },
+  { name: 'মাঝারি', icon: 'bolt', desc: 'অর্থ থেকে আরবি, আর আয়াতের খালি ঘর', n: 10 },
+  { name: 'কঠিন', icon: 'trophy', desc: 'শব্দ সাজিয়ে আয়াত গড়ুন, অনুবাদ চিনুন', n: 8 }
+];
+
+/* ---------- ছোট সহায়ক ---------- */
+var app = document.getElementById('app');
+var layer = document.getElementById('layer');
+function $(s, r) { return (r || document).querySelector(s); }
+function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function BN(v) { return String(v); }          // সংখ্যা ইংরেজি অঙ্কে (1, 2, 3) দেখায়, Kohinoor ফন্টে
+function MN(w) { return [w.m].concat(w.sy || []).join(' / '); }   // একটি শব্দের সব অর্থ
+function senseShort(t) { return String(t).split(/[,(:]/)[0].trim(); }
+function NUM(n) { return BN(Number(n).toLocaleString('en-IN')); }
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.random() * (i + 1) | 0, t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function ic(n) { return '<i class="ic ic-' + n + '" aria-hidden="true"></i>'; }
+function uniq(list) { var seen = {}; return list.filter(function (w) { if (seen[w.a]) return false; seen[w.a] = 1; return true; }); }
+function dayNo(date) { var d = date || new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
+function fileName(n) { return String(n).padStart(3, '0') + '-' + SURAHS[n - 1][0] + '.html'; }
+function sName(n) { return SURAHS[n - 1][1]; }
+
+/* ---------- সেভ ---------- */
+var KEY = 'quran-words-onubad-v1';
+function fresh() {
+  return { pts: 0, st: { d: 0, n: 0 }, day: { d: 0, w: 0, a: 0, t: 0 }, words: {}, ay: {}, les: {}, tests: [], last: 1,
+    set: { theme: 'light', fs: 1, pr: true, mn: true, snd: true } };
+}
+function loadState() {
+  var f = fresh();
+  try {
+    var r = JSON.parse(localStorage.getItem(KEY));
+    if (r && typeof r === 'object') {
+      Object.keys(f).forEach(function (k) {
+        if (r[k] === undefined || r[k] === null || typeof r[k] !== typeof f[k]) return;
+        if (k === 'set' || k === 'day' || k === 'st') Object.assign(f[k], r[k]); else f[k] = r[k];
+      });
+    }
+  } catch (e) {}
+  return f;
+}
+var S = loadState(), warned = false;
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (e) { if (!warned) { warned = true; toast('এই ব্রাউজারে অগ্রগতি সেভ হচ্ছে না', 'no'); } }
+}
+function today() { var t = dayNo(); if (S.day.d !== t) S.day = { d: t, w: 0, a: 0, t: 0 }; return S.day; }
+function touch() { var t = dayNo(); today(); if (S.st.d !== t) { S.st.n = S.st.d === t - 1 ? S.st.n + 1 : 1; S.st.d = t; } }
+function streak() { return S.st.d >= dayNo() - 1 ? S.st.n : 0; }
+
+function progress() {
+  var lemmas = {}, words = 0, sum = 0, k;
+  for (k in S.words) { words++; lemmas[S.words[k].k] = S.words[k].c; }
+  for (k in lemmas) sum += lemmas[k];
+  return { words: words, ayahs: Object.keys(S.ay).length, pct: Math.min(100, sum / QURAN_WORDS * 100) };
+}
+function pctText(p) { return BN(p === 0 ? '0' : p < 99.95 ? p.toFixed(1) : '100') + '%'; }
+function dueList() { var t = dayNo(); return Object.keys(S.words).filter(function (k) { return S.words[k].due <= t; }); }
+
+/* ---------- সূরার ফাইল ---------- */
+var DATA = {}, SRC = {}, pending = {}, scanDone = false;
+function register(d) {
+  if (!d || !(d.n >= 1 && d.n <= 114) || !Array.isArray(d.v) || !d.v.length) return false;
+  d.v.forEach(function (a, ai) { a.w.forEach(function (w, wi) { w.sn = d.n; w.ai = ai; w.wi = wi; }); });
+  d.v.forEach(function (a) {
+    a.w.forEach(function (w) {
+      var s = S.words[w.a];
+      if (s && s.sn === d.n) { s.m = w.m; s.p = w.p; s.sy = w.sy; s.al = w.al; s.at = w.at; s.nt = w.nt; }
+    });
+  });
+  DATA[d.n] = d; return true;
+}
+window.QW = { surah: function (d) { if (register(d)) SRC[d.n] = 'file'; } };
+
+function loadScript(n) {
+  if (SRC[n] === 'file') return Promise.resolve(true);
+  if (pending[n]) return pending[n];
+  pending[n] = new Promise(function (resolve) {
+    var s = document.createElement('script');
+    function done() { s.remove(); delete pending[n]; resolve(SRC[n] === 'file'); }
+    s.charset = 'utf-8'; s.onload = done; s.onerror = done; s.src = fileName(n);
+    document.head.appendChild(s);
+  });
+  return pending[n];
+}
+
+/* কিছু ফোনে পাশের ফাইল পড়া যায় না। তখন ব্যবহারকারী ফাইল বেছে দিলে তা ব্রাউজারে রাখা হয়। */
+function parseFile(text) {
+  var a = text.indexOf('QW.surah('), b = text.indexOf('\n/*', a);
+  if (a < 0 || b < 0) return null;
+  try { var j = text.slice(a + 9, b).trim().replace(/\);$/, ''); var d = JSON.parse(j); return d && d.n >= 1 && d.n <= 114 && Array.isArray(d.v) ? d : null; }
+  catch (e) { return null; }
+}
+function db() {
+  return new Promise(function (res, rej) {
+    var r = indexedDB.open('quran-words-files', 1);
+    r.onupgradeneeded = function () { r.result.createObjectStore('s'); };
+    r.onsuccess = function () { res(r.result); };
+    r.onerror = function () { rej(r.error); };
+  });
+}
+function keepFile(n, text) { return db().then(function (d) { d.transaction('s', 'readwrite').objectStore('s').put(text, n); return true; }).catch(function () { return false; }); }
+function loadKept() {
+  return db().then(function (d) {
+    return new Promise(function (res) {
+      var q = d.transaction('s').objectStore('s').openCursor();
+      q.onsuccess = function () {
+        var c = q.result; if (!c) return res();
+        var data = parseFile(c.value);
+        if (data && !DATA[data.n] && register(data)) SRC[data.n] = 'kept';
+        c['continue']();
+      };
+      q.onerror = function () { res(); };
+    });
+  }).catch(function () {});
+}
+function readText(file) {
+  return new Promise(function (res) {
+    var r = new FileReader();
+    r.onload = function () { res(String(r.result)); };
+    r.onerror = function () { res(''); };
+    r.readAsText(file, 'utf-8');
+  });
+}
+function importFiles(files) {
+  var ok = 0, bad = 0;
+  return Array.prototype.reduce.call(files, function (p, f) {
+    return p.then(function () {
+      return readText(f).then(function (t) {
+        var d = parseFile(t);
+        if (d && register(d)) { SRC[d.n] = SRC[d.n] === 'file' ? 'file' : 'kept'; ok++; return keepFile(d.n, t); }
+        bad++;
+      });
+    });
+  }, Promise.resolve()).then(function () {
+    if (ok) toast(NUM(ok) + 'টি সূরা যোগ হয়েছে', 'ok'); else if (bad) toast('এটি এই অ্যাপের সূরার ফাইল নয়', 'no');
+    screenKey = ''; render();
+  });
+}
+function scan() {
+  var queue = SURAHS.map(function (_, i) { return i + 1; });
+  function worker() {
+    var n = queue.shift();
+    if (!n) return Promise.resolve();
+    return loadScript(n).then(function (ok) { if (ok) found(n); return worker(); });
+  }
+  return Promise.all([worker(), worker(), worker(), worker()])
+    .then(loadKept)
+    .then(function () { scanDone = true; if (screenKey === 'home') refreshHome(); });
+}
+function found(n) {
+  if (screenKey !== 'home') return;
+  var row = $('[data-row="' + n + '"]'); if (row) row.outerHTML = rowHTML(n);
+  refreshHome();
+}
+function availableCount() { return Object.keys(DATA).length; }
+
+/* ---------- শব্দ, আওয়াজ, বার্তা ---------- */
+var toastTimer;
+function toast(msg, type, ms) {
+  var t = document.getElementById('toast');
+  t.className = 'toast ' + (type || '');
+  t.innerHTML = ic(type === 'ok' ? 'check' : type === 'no' ? 'x' : 'bell') + '<span>' + esc(msg) + '</span>';
+  void t.offsetWidth; t.classList.add('on');
+  clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove('on'); }, ms || 2300);
+}
+var audio;
+function chime(ok) {
+  if (!ok && navigator.vibrate) { try { navigator.vibrate(70); } catch (e) {} }
+  if (!S.set.snd) return;
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === 'suspended') audio.resume();
+    var now = audio.currentTime;
+    (ok ? [[660, 0], [990, .1]] : [[220, 0], [175, .13]]).forEach(function (p) {
+      var o = audio.createOscillator(), g = audio.createGain(), at = now + p[1];
+      o.type = ok ? 'sine' : 'triangle'; o.frequency.value = p[0];
+      g.gain.setValueAtTime(.0001, at); g.gain.exponentialRampToValueAtTime(.11, at + .02); g.gain.exponentialRampToValueAtTime(.0001, at + .2);
+      o.connect(g); g.connect(audio.destination); o.start(at); o.stop(at + .22);
+    });
+  } catch (e) {}
+}
+function applySettings() {
+  var el = document.documentElement;
+  el.dataset.theme = S.set.theme; el.style.setProperty('--fs', S.set.fs);
+  var m = $('meta[name=theme-color]');
+  if (m) m.content = screenKey === 'home' ? (S.set.theme === 'dark' ? '#0c6e4a' : '#0e8f5e') : (S.set.theme === 'dark' ? '#0b1612' : '#edf6f1');
+}
+
+/* ---------- পথচলা (ফোনের ব্যাক বাটনসহ) ---------- */
+var depth = 0, replacing = false, screenKey = '', scrollMem = {}, lastPath = '';
+function path() { return location.hash.replace(/^#\/?/, '') || 'home'; }
+function go(p) { location.hash = '#/' + p; }
+function rep(p) { replacing = true; location.replace('#/' + p); }
+function back() { if (depth > 0) history.back(); else rep('home'); }
+function onHash() {
+  var st = history.state, goingBack = false;
+  if (st && typeof st.d === 'number') { goingBack = st.d < depth; depth = st.d; }
+  else { if (!replacing) depth++; try { history.replaceState({ d: depth }, ''); } catch (e) {} }
+  replacing = false;
+  scrollMem[lastPath] = window.scrollY;
+  render(goingBack);
+}
+
+/* ---------- পর্দা আঁকা ---------- */
+var run = null;
+function render(goingBack) {
+  var p = path(), s = p.split('/');
+  if (s[0] !== 'les' && s[0] !== 'test' && s[0] !== 'rev') run = null;
+  var key = s[0] === 's' ? 's/' + s[1] + '/' + (s[2] === 'w' ? currentTab : (s[2] || 'read')) : p;
+  lastPath = p;
+  if (s[0] === 's' && s[2] === 'w' && screenKey === key) return wordSheet(+s[1], +s[3], +s[4]);
+  layer.innerHTML = ''; lock(false);
+  if (key === screenKey && s[0] === 's') return;
+  screenKey = key;
+  if (s[0] === 'home') home();
+  else if (s[0] === 'review') reviewTab();
+  else if (s[0] === 'khata') khata(s[1] || 'tests');
+  else if (s[0] === 'set') settings();
+  else if (s[0] === 's' && SURAHS[s[1] - 1]) {
+    surah(+s[1], s[2] === 'w' ? currentTab : (s[2] || 'read'));
+    if (s[2] === 'w' && DATA[s[1]]) wordSheet(+s[1], +s[3], +s[4]);
+  }
+  else if (s[0] === 'les' && SURAHS[s[1] - 1]) session('les', +s[1], +s[2] || 0);
+  else if (s[0] === 'test' && SURAHS[s[1] - 1]) session('test', +s[1], +s[2] || 0);
+  else if (s[0] === 'rev') session('rev', 0, 0);
+  else { screenKey = ''; return rep('home'); }
+  applySettings();
+  window.scrollTo(0, goingBack || s[0] === 'home' ? (scrollMem[p] || 0) : 0);
+}
+
+function navHTML(on) {
+  var due = dueList().length;
+  return '<nav class="nav">' + [['home', 'home', 'হোম'], ['review', 'repeat', 'ঝালাই'], ['khata', 'book', 'খাতা'], ['set', 'gear', 'সেটিংস']].map(function (t) {
+    return '<button data-act="tab" data-to="' + t[0] + '" class="' + (on === t[0] ? 'on' : '') + '"><span>' + ic(t[1]) + '</span>' + t[2] +
+      (t[0] === 'review' && due ? '<b class="badge">' + BN(due > 99 ? '99+' : due) + '</b>' : '') + '</button>';
+  }).join('') + '</nav>';
+}
+
+/* হোম */
+var query = '', onlyHave = false;
+function heroHTML() {
+  var p = progress(), full = Math.floor(p.pct), cells = '', i, frac = p.pct - full;
+  for (i = 0; i < 100; i++) cells += i < full ? '<i class="on"></i>' :
+    (i === full && frac > 0 ? '<i style="background:linear-gradient(90deg,var(--pri) ' + Math.max(25, frac * 100) + '%,var(--line) 0)"></i>' : '<i></i>');
+  return '<div class="top"><span class="pct">' + pctText(p.pct) + '</span><p><b>কুরআনের শব্দ আপনার চেনা</b>' +
+    (p.words ? '100টি ঘর মানে কুরআনের সব শব্দ' : 'ফাতিহার শব্দগুলো শিখলেই প্রায় 13টি ঘর ভরবে') + '</p></div>' +
+    '<div class="cells" role="img" aria-label="অগ্রগতি ' + pctText(p.pct) + '">' + cells + '</div>' +
+    '<div class="facts"><div class="fact"><b>' + NUM(p.words) + '</b>শেখা শব্দ</div><div class="fact"><b>' + NUM(p.ayahs) + ' / ' + NUM(QURAN_AYAHS) + '</b>পড়া আয়াত</div></div>';
+}
+function tasksHTML() {
+  var d = today();
+  return [['star', '5টি নতুন শব্দ শিখুন', d.w, 5], ['book', '3টি আয়াত পড়ুন', d.a, 3], ['target', '1টি পরীক্ষা বা ঝালাই দিন', d.t, 1]].map(function (t) {
+    var v = Math.min(t[2], t[3]), done = v >= t[3];
+    return '<div class="task' + (done ? ' done' : '') + '"><span class="tile">' + ic(done ? 'check' : t[0]) + '</span><div class="t"><span>' + t[1] + '<span class="mut">' + BN(v) + '/' + BN(t[3]) + '</span></span><i class="bar"><u style="width:' + v / t[3] * 100 + '%"></u></i></div></div>';
+  }).join('');
+}
+function contHTML() {
+  var n = DATA[S.last] ? S.last : +Object.keys(DATA)[0];
+  if (!n) {
+    if (!scanDone) return '<div class="loading"><div class="spin"></div>সূরার ফাইল খোঁজা হচ্ছে</div>';
+    return '<button class="cont" data-act="pick"><span class="t"><small>কোনো সূরা পাওয়া যায়নি</small><b>সূরার ফাইল যোগ করুন</b></span><span class="go">' + ic('plus') + '</span></button>';
+  }
+  var ls = lessonsOf(DATA[n]), i = 0;
+  while (i < ls.length && S.les[n + ':' + i]) i++;
+  var all = i >= ls.length;
+  return '<button class="cont" data-act="' + (all ? 'open' : 'lesson') + '" data-n="' + n + '" data-i="' + i + '"><span class="t"><small>' +
+    (all ? 'সব পাঠ শেষ হয়েছে' : progress().words ? 'যেখানে ছিলেন' : 'এখান থেকে শুরু করুন') + '</small><b>সূরা ' + esc(sName(n)) + (all ? '' : ', পাঠ ' + BN(i + 1)) + '</b></span><span class="go">' + ic('play') + '</span></button>';
+}
+function rowHTML(n) {
+  var s = SURAHS[n - 1], have = !!DATA[n], read = 0, i;
+  if (have) for (i = 1; i <= s[2]; i++) if (S.ay[n + ':' + i]) read++;
+  return '<button class="row' + (have ? '' : ' off') + '" data-row="' + n + '" data-act="open" data-n="' + n + '"' + (hidden(n) ? ' hidden' : '') + '>' +
+    '<span class="num star8">' + BN(n) + '</span><span class="t"><b>' + esc(s[1]) + '</b><small>' + BN(s[2]) + ' আয়াত</small>' +
+    (read ? '<i class="bar"><u style="width:' + read / s[2] * 100 + '%"></u></i>' : '') + '</span>' +
+    '<span class="ar nm">' + s[3] + '</span><span class="end">' + ic(have ? 'chev' : 'lock') + '</span></button>';
+}
+function hidden(n) {
+  if (onlyHave && !DATA[n]) return true;
+  if (!query) return false;
+  var q = query.replace(/[০-৯]/g, function (d) { return '০১২৩৪৫৬৭৮৯'.indexOf(d); }).toLowerCase().replace(/^(সূরা|সুরা|surah|sura)\s*/, '');
+  if (/^\d+$/.test(q)) return String(n) !== q;
+  var s = SURAHS[n - 1];
+  return (s[1] + ' ' + s[0].replace(/-/g, ' ') + ' ' + s[3]).toLowerCase().indexOf(q) < 0;
+}
+function filterRows() {
+  var shown = 0;
+  $$('[data-row]').forEach(function (r) { var h = hidden(+r.dataset.row); r.hidden = h; if (!h) shown++; });
+  var e = $('#none'); if (e) e.hidden = shown > 0;
+}
+function chipsHTML() {
+  return '<button class="chip' + (onlyHave ? '' : ' on') + '" data-act="filter" data-v="0">সব সূরা</button>' +
+    '<button class="chip' + (onlyHave ? ' on' : '') + '" data-act="filter" data-v="1">যোগ আছে (' + BN(availableCount()) + ')</button>';
+}
+function home() {
+  app.innerHTML =
+    '<header class="hd"><div class="brand"><span class="logo star8">ق</span><h1>কুরআন ওয়ার্ডস - অনুবাদ</h1></div>' +
+    '<div class="greet"><p>আসসালামু আলাইকুম</p><div class="pills"><span class="stat" title="টানা দিন">' + ic('flame') + BN(streak()) + ' দিন</span><span class="stat" title="পয়েন্ট">' + ic('star') + NUM(S.pts) + '</span></div></div></header>' +
+    '<main class="wrap"><section class="card hero" id="hero">' + heroHTML() + '</section>' +
+    '<div id="cont">' + contHTML() + '</div>' +
+    '<h2 class="sec">আজকের কাজ</h2><section class="card tasks">' + tasksHTML() + '</section>' +
+    '<h2 class="sec">সূরা</h2><label class="search">' + ic('search') + '<input id="q" type="search" placeholder="নাম বা নম্বর লিখুন" autocomplete="off" value="' + esc(query) + '"></label>' +
+    '<div class="chips" id="chips">' + chipsHTML() + '</div>' +
+    '<div class="list">' + SURAHS.map(function (_, i) { return rowHTML(i + 1); }).join('') + '<p class="empty" id="none" hidden>কোনো সূরা মেলেনি</p></div></main>' + navHTML('home');
+  filterRows();
+}
+function refreshHome() {
+  var c = $('#cont'); if (c) c.innerHTML = contHTML();
+  var h = $('#chips'); if (h) h.innerHTML = chipsHTML();
+  filterRows();
+}
+
+/* সূরা */
+var currentTab = 'read', pageOf = {}, PER = 20;
+function topBar(title, extra) {
+  return '<div class="top-bar"><button class="sq" data-act="back" aria-label="পেছনে">' + ic('back') + '</button><h2>' + title + '</h2>' + (extra || '') + '</div>';
+}
+function surah(n, tab) {
+  currentTab = tab;
+  var d = DATA[n];
+  if (!d) {
+    app.innerHTML = topBar('সূরা ' + esc(sName(n))) + '<div class="loading"><div class="spin"></div>খোলা হচ্ছে</div>';
+    var want = screenKey;
+    loadScript(n).then(function (ok) { return ok || loadKept().then(function () { return !!DATA[n]; }); }).then(function (ok) {
+      if (screenKey !== want) return;
+      if (ok) { screenKey = ''; render(); } else missing(n);
+    });
+    return;
+  }
+  S.last = n; save();
+  var tabs = [['read', 'book', 'পড়া'], ['learn', 'star', 'শেখা'], ['test', 'target', 'পরীক্ষা']];
+  app.innerHTML = topBar('সূরা ' + esc(sName(n)), '<button class="sq" data-act="tab" data-to="set" aria-label="লেখার সেটিংস">' + ic('gear') + '</button>') +
+    '<div class="seg">' + tabs.map(function (t) { return '<button data-act="seg" data-n="' + n + '" data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + ic(t[1]) + t[2] + '</button>'; }).join('') + '</div>' +
+    '<main class="page">' + (tab === 'learn' ? learnHTML(d) : tab === 'test' ? testHTML(d) : readHTML(d)) + '</main>';
+}
+function missing(n) {
+  app.innerHTML = topBar('সূরা ' + esc(sName(n))) +
+    '<main class="page"><div class="card empty"><span class="num star8" style="margin:0 auto 12px">' + BN(n) + '</span><h3 class="h" style="color:var(--ink)">এই সূরা এখনো যোগ হয়নি</h3>' +
+    '<p style="margin:8px 0 16px"><b dir="ltr">' + fileName(n) + '</b><br>এই ফাইলটি index.html-এর পাশে রাখুন, অথবা নিচের বোতাম চেপে বেছে দিন।</p>' +
+    '<button class="btn" data-act="pick">' + ic('plus') + 'ফাইল বেছে দিন</button></div></main>';
+}
+function ayahHTML(d, i) {
+  var n = d.n, a = d.v[i], done = S.ay[n + ':' + (i + 1)];
+  return '<article class="card ay" id="ay' + i + '"><div class="ay-h"><span class="num star8">' + BN(i + 1) + '</span>' +
+    '<button class="mark' + (done ? ' on' : '') + '" data-act="mark" data-n="' + n + '" data-i="' + i + '" aria-pressed="' + !!done + '">' + ic('check') + (done ? 'পড়েছি' : 'পড়া হলো?') + '</button></div>' +
+    '<p class="ar txt" lang="ar">' + a.w.map(function (w) { return w.a; }).join(' ') + '</p>' +
+    (S.set.pr ? '<p class="pron">' + esc(a.p) + '</p>' : '') +
+    (S.set.mn ? '<p class="tran">' + esc(a.t) + '</p>' : '') +
+    '<div class="words">' + a.w.map(function (w, j) {
+      return '<button class="wd' + (S.words[w.a] ? ' got' : '') + '" data-act="word" data-n="' + n + '" data-a="' + i + '" data-w="' + j + '"><span class="ar" lang="ar">' + w.a + '</span>' +
+        (S.set.pr ? '<small class="p">' + esc(w.p) + '</small>' : '') + (S.set.mn ? '<small>' + esc(w.m) + '</small>' : '') + '</button>';
+    }).join('') + '</div></article>';
+}
+function readHTML(d) {
+  var n = d.n, pages = Math.ceil(d.v.length / PER), pg = Math.min(pages - 1, pageOf[n] || 0), h = '', i;
+  h += '<div class="frame"><div><div class="ar" lang="ar">سورة ' + SURAHS[n - 1][3] + '</div><p>' + BN(d.v.length) + ' আয়াত। শব্দে চাপ দিলে বিস্তারিত দেখাবে</p></div></div>';
+  if (n !== 1 && n !== 9 && pg === 0) h += '<p class="ar bsm" lang="ar">' + BISMILLAH + '</p>';
+  for (i = pg * PER; i < Math.min(d.v.length, (pg + 1) * PER); i++) h += ayahHTML(d, i);
+  if (pages > 1) h += '<div class="pager"><button class="btn alt" data-act="page" data-n="' + n + '" data-v="' + (pg - 1) + '"' + (pg ? '' : ' disabled') + '>আগের</button><span>' + BN(pg + 1) + ' / ' + BN(pages) + '</span><button class="btn alt" data-act="page" data-n="' + n + '" data-v="' + (pg + 1) + '"' + (pg < pages - 1 ? '' : ' disabled') + '>পরের</button></div>';
+  return h + '<p class="note">অনুবাদ: ' + esc(d.by) + '<br>বাংলা উচ্চারণ কেবল সহায়ক। শুদ্ধ পড়া শিখতে ক্বারীর কাছে শুনে নিন।</p>';
+}
+
+/* পাঠ ভাগ করা: প্রতি পাঠে প্রায় ৪ থেকে ৬টি শব্দ */
+function lessonsOf(d) {
+  if (d._ls) return d._ls;
+  var out = [], cur = [];
+  function flush() { if (cur.length) { out.push(cur); cur = []; } }
+  d.v.forEach(function (a) {
+    var ws = a.w, size = ws.length <= 6 ? ws.length : Math.ceil(ws.length / Math.ceil(ws.length / 5)), i, part;
+    for (i = 0; i < ws.length; i += size) {
+      part = ws.slice(i, i + size);
+      if (cur.length + part.length > 6) flush();
+      cur = cur.concat(part);
+      if (cur.length >= 4) flush();
+    }
+  });
+  if (cur.length && cur.length < 3 && out.length) out[out.length - 1] = out[out.length - 1].concat(cur); else flush();
+  d._ls = out; return out;
+}
+function lessonLabel(d, l) {
+  var a = l[0], z = l[l.length - 1];
+  if (a.ai !== z.ai) return 'আয়াত ' + BN(a.ai + 1) + '–' + BN(z.ai + 1);
+  if (l.length < d.v[a.ai].w.length) return 'আয়াত ' + BN(a.ai + 1) + (a.wi === 0 ? ', প্রথম ভাগ' : z.wi === d.v[a.ai].w.length - 1 ? ', শেষ ভাগ' : ', মাঝের ভাগ');
+  return 'আয়াত ' + BN(a.ai + 1);
+}
+function starRow(k) { var h = '<span class="stars">', i; for (i = 1; i <= 3; i++) h += '<i class="ic ic-star' + (i <= k ? ' on' : '') + '"></i>'; return h + '</span>'; }
+function learnHTML(d) {
+  var ls = lessonsOf(d), now = -1, h = '<div class="path">';
+  ls.forEach(function (l, i) { if (now < 0 && !S.les[d.n + ':' + i]) now = i; });
+  ls.forEach(function (l, i) {
+    var stars = S.les[d.n + ':' + i] || 0, x = Math.round(Math.sin(i * 1.05) * 78);
+    if (i) { var px = Math.round(Math.sin((i - .5) * 1.05) * 78); h += '<div class="trail" style="--x:' + px + 'px"><i></i><i></i></div>'; }
+    h += '<div class="node' + (stars ? ' done' : i === now ? ' now' : '') + '" style="--x:' + x + 'px">' + (i === now ? '<span class="bubble">শুরু</span>' : '') +
+      '<button class="stone" data-act="lesson" data-n="' + d.n + '" data-i="' + i + '" aria-label="পাঠ ' + BN(i + 1) + '"><span>' + ic(stars ? 'check' : i === now ? 'play' : 'star') + '</span></button>' +
+      starRow(stars) + '<b>পাঠ ' + BN(i + 1) + '</b><small>' + lessonLabel(d, l) + '</small></div>';
+  });
+  return h + '</div>';
+}
+function testHTML(d) {
+  return LEVELS.map(function (l, i) {
+    var best = null;
+    S.tests.forEach(function (t) { if (t[1] === d.n && t[2] === i && (!best || t[3] / t[4] > best[3] / best[4])) best = t; });
+    return '<button class="card lv" data-act="test" data-n="' + d.n + '" data-i="' + i + '"><span class="tile">' + ic(l.icon) + '</span><span class="t"><b>' + l.name + '</b><small>' + l.desc + '</small></span>' +
+      (best ? '<span class="score">' + BN(best[3]) + '/' + BN(best[4]) + '<small>সেরা</small></span>' : ic('chev')) + '</button>';
+  }).join('') + '<p class="note">ফল জমা থাকবে খাতায়</p>';
+}
+
+/* ---------- একটি শব্দের বিস্তারিত ---------- */
+function wordInfo(w) {
+  var many = !!(w.al && w.al.length), ar = '<span class="ar" lang="ar">';
+  var root = w.r ? '<p class="w-root">মূল অক্ষর ' + ar + esc(w.r[0]) + '</span> (' + esc(w.r[1]) + ')। এই মূলের শব্দ কুরআনে ' + NUM(w.r[2]) + ' বার</p>' : '';
+  var h = '<div class="face"><div class="ar w-ar" lang="ar">' + w.a + '</div><div><span class="w-pr">' + esc(w.p) + '</span></div>' +
+    '<div class="w-hr"></div><div class="w-lbl">অর্থ</div><div class="w-mn">' + esc(MN(w)) + '</div>';
+  if (w.s) h += '<div class="w-parts">' + w.s.map(function (p) { return '<div>' + ar + esc(p[0]) + '</span>' + esc(p[1]) + '</div>'; }).join('') + '</div>';
+  if (many) h += '<button class="w-more" data-act="more"><span><small>' + esc(w.at) + '</small><b>' + esc(w.al.map(function (x) { return senseShort(x[0]); }).join(' / ')) + '</b></span>' + ic('chev') + '</button>';
+  if (w.nt) h += '<p class="w-note">' + esc(w.nt) + '</p>';
+  h += '<div class="w-cnt">' + ar + esc(w.d) + '</span> শব্দটি কুরআনে ' + NUM(w.c) + ' বার এসেছে' +
+    '<small>সব রূপ মিলিয়ে। ঠিক এই রূপে ' + NUM(w.x) + ' বার' + (w.sn === 1 && w.ai === 0 ? '<br>অন্য সূরার শুরুর বিসমিল্লাহ গোনায় ধরা হয়নি' : '') + '</small></div>';
+  if (!many) return h + root + '</div>';
+  return h + '</div><div class="face" data-face="more" hidden><div class="w-more-h">' + ar + w.a + '</span><span class="w-lbl">' + esc(w.at) + '</span></div>' +
+    w.al.map(function (x) {
+      return '<div class="sense"><div class="t"><b>' + esc(x[0]) + '</b><small>' + esc(x[2]) + '<br>সূরা ' + esc(sName(x[3])) + ', আয়াত ' + BN(x[4]) + '</small></div>' + ar + esc(x[1]) + '</span></div>';
+    }).join('') + root + '<button class="w-back" data-act="more">' + ic('back') + 'শব্দে ফিরে যান</button></div>';
+}
+function wordSheet(n, ai, wi) {
+  var d = DATA[n], w = d && d.v[ai] && d.v[ai].w[wi];
+  if (!w) return;
+  var flat = []; d.v.forEach(function (a) { flat = flat.concat(a.w); });
+  var at = flat.indexOf(w), prev = flat[at - 1], next = flat[at + 1];
+  function nb(x, dir, label) { return '<button class="btn alt" data-act="peek" data-dir="' + dir + '" data-n="' + n + '"' + (x ? ' data-a="' + x.ai + '" data-w="' + x.wi + '"' : ' disabled') + '>' + label + '</button>'; }
+  var title = 'আয়াত ' + BN(ai + 1) + ', শব্দ ' + BN(wi + 1), body = '<div class="fit">' + wordInfo(w) + '</div>';
+  var nav = nb(prev, -1, 'আগের শব্দ') + nb(next, 1, 'পরের শব্দ');
+  var sheet = $('.sheet', layer);
+  if (sheet) {
+    /* শিট জায়গাতেই থাকে, শুধু শব্দটি পাশ থেকে আসে */
+    var side = at < +sheet.dataset.at ? 'from-l' : 'from-r';
+    sheet.dataset.at = at;
+    $('.sheet-h .w-lbl', sheet).textContent = title;
+    $('.sheet-view', sheet).innerHTML = '<div class="slide ' + side + '">' + body + '</div>';
+    $('.sheet-nav', sheet).innerHTML = nav;
+  } else {
+    layer.innerHTML = '<div class="veil" data-act="veil"><div class="sheet" role="dialog" aria-modal="true" aria-label="শব্দের বিস্তারিত" data-at="' + at + '"><div class="grab"></div><div class="sheet-h"><span class="w-lbl">' + title + '</span><button class="sq" data-act="back" aria-label="বন্ধ">' + ic('x') + '</button></div>' +
+      '<div class="sheet-view" data-swipe="word"><div class="slide">' + body + '</div></div><div class="sheet-nav">' + nav + '</div></div></div>';
+  }
+  fitSoon();
+}
+
+/* ---------- পর্দায় আঁটানো: কার্ড ও প্রশ্নের পর্দা স্ক্রল হয় না ---------- */
+function lock(on) { document.documentElement.classList.toggle('locked', on); }
+function fitBox(inner) {
+  var box = inner.parentNode, cs = getComputedStyle(box);
+  inner.style.transform = ''; box.classList.remove('tall');
+  var room = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), need = inner.offsetHeight;
+  if (room <= 0 || need <= room) return;
+  var k = room / need;
+  if (k < .5) box.classList.add('tall'); else inner.style.transform = 'scale(' + k.toFixed(4) + ')';
+}
+function refit() { $$('.fit').forEach(fitBox); }
+function fitSoon() { refit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(refit); }
+
+/* ---------- প্রশ্ন তৈরি ---------- */
+function allWords(n) { var out = []; DATA[n].v.forEach(function (a) { out = out.concat(a.w); }); return uniq(out); }
+function stored(k) { var v = S.words[k]; return { a: k, p: v.p, m: v.m, g: v.g, k: v.k, c: v.c, x: v.x, d: v.d, r: v.r, s: v.s, sn: v.sn, sy: v.sy, al: v.al, at: v.at, nt: v.nt }; }
+/* বিকল্পে কখনো একই অর্থের বা কাছাকাছি অর্থের দুটি শব্দ রাখা হয় না */
+function options(w, field, count, avoid) {
+  var pool = [];
+  if (DATA[w.sn]) pool = shuffle(allWords(w.sn));
+  Object.keys(DATA).forEach(function (n) { if (+n !== w.sn && pool.length < 60) pool = pool.concat(shuffle(allWords(+n)).slice(0, 12)); });
+  pool = pool.concat(shuffle(Object.keys(S.words).map(stored)));
+  var groups = {}, texts = {}, out = [w];
+  groups[w.g] = 1; texts[w[field]] = 1;
+  (avoid || []).forEach(function (x) { texts[x[field]] = 1; groups[x.g] = 1; });
+  for (var i = 0; i < pool.length && out.length < count; i++) {
+    var c = pool[i];
+    if (groups[c.g] || texts[c[field]]) continue;
+    groups[c.g] = 1; texts[c[field]] = 1; out.push(c);
+  }
+  return shuffle(out);
+}
+function build(q) {
+  if (q.ready) return q;
+  var w = q.w, d = q.t === 'c' || q.t === 'f' ? DATA[w.sn] : null;
+  if (q.t === 'm' || q.t === 'c') { q.opts = options(w, 'm', 4).map(function (o) { return { h: esc(MN(o)), ok: o === w }; }); }
+  if (q.t === 'a') { q.opts = options(w, 'a', 4).map(function (o) { return { h: '<span class="ar" lang="ar">' + o.a + '</span>', ok: o === w }; }); }
+  if (q.t === 'f') { q.opts = options(w, 'a', 4, d.v[w.ai].w.filter(function (x) { return x !== w; })).map(function (o) { return { h: '<span class="ar" lang="ar">' + o.a + '</span>', ok: o === w }; }); }
+  if (q.t === 'r') {
+    var here = DATA[q.n].v[q.ai], seen = {}; seen[here.t] = 1;
+    var others = shuffle(DATA[q.n].v).filter(function (v) { if (seen[v.t]) return false; seen[v.t] = 1; return true; }).slice(0, 3);
+    q.opts = shuffle([here].concat(others)).map(function (v) { return { h: esc(v.t), ok: v === here }; });
+  }
+  if (q.t === 'o') {
+    var words = DATA[q.n].v[q.ai].w;
+    q.want = words.map(function (x) { return x.a; });
+    q.bank = shuffle(words.map(function (x) { return x.a; }));
+    if (q.bank.join(' ') === q.want.join(' ')) q.bank.reverse();
+    q.put = [];
+  }
+  if (q.t === 'p') { q.left = shuffle(q.ws); q.right = shuffle(q.ws); q.gone = {}; q.miss = 0; }
+  q.ready = true; return q;
+}
+function lessonSteps(n, i) {
+  var d = DATA[n], lesson = lessonsOf(d)[i], words = uniq(lesson), steps = [];
+  words.forEach(function (w) { steps.push({ t: 'card', w: w }); });
+  shuffle(words).forEach(function (w) { steps.push({ t: 'm', w: w }); });
+  var seen = {}, pairs = shuffle(words).filter(function (w) { if (seen[w.g]) return false; seen[w.g] = 1; return true; }).slice(0, 4);
+  if (pairs.length >= 3) steps.push({ t: 'p', ws: pairs });
+  var asked = shuffle(words);
+  asked.slice(0, 2).forEach(function (w) { steps.push({ t: 'a', w: w }); });
+  if (asked[2]) steps.push({ t: 'c', w: asked[2] });
+  steps.push({ t: 'f', w: asked[asked.length - 1] });
+  var ayahs = {}; lesson.forEach(function (w) { ayahs[w.ai] = 1; });
+  Object.keys(ayahs).forEach(function (ai) {
+    var len = d.v[ai].w.length, last = d.v[ai].w[len - 1];
+    if (len >= 3 && len <= 9 && lesson.indexOf(last) >= 0) steps.push({ t: 'o', n: n, ai: +ai });
+  });
+  return steps;
+}
+function testSteps(n, level) {
+  var d = DATA[n], words = shuffle(allWords(n)), count = LEVELS[level].n, steps = [], i;
+  function word(k) { return words[k % words.length]; }
+  if (level === 0) for (i = 0; i < Math.min(count, words.length); i++) steps.push({ t: 'm', w: word(i) });
+  else if (level === 1) for (i = 0; i < Math.min(count, words.length); i++) steps.push({ t: ['a', 'f', 'c'][i % 3], w: word(i) });
+  else {
+    var orderable = shuffle(d.v.map(function (v, k) { return k; }).filter(function (k) { return d.v[k].w.length >= 3 && d.v[k].w.length <= 10; })).slice(0, 4);
+    orderable.forEach(function (ai) { steps.push({ t: 'o', n: n, ai: ai }); });
+    if (d.v.length >= 4) shuffle(d.v.map(function (v, k) { return k; })).slice(0, 2).forEach(function (ai) { steps.push({ t: 'r', n: n, ai: ai }); });
+    for (i = 0; steps.length < count && i < words.length; i++) steps.push({ t: 'a', w: word(i) });
+    steps = shuffle(steps);
+  }
+  return steps;
+}
+function reviewSteps() {
+  var keys = dueList(), practice = !keys.length;
+  if (practice) keys = shuffle(Object.keys(S.words));
+  else keys.sort(function (a, b) { return S.words[a].b - S.words[b].b || S.words[a].due - S.words[b].due; });
+  return { practice: practice, steps: shuffle(keys.slice(0, 10)).map(function (k, i) { return { t: i % 3 === 2 ? 'a' : 'm', w: stored(k) }; }) };
+}
+
+/* ---------- পাঠ / পরীক্ষা / ঝালাই চালানো ---------- */
+function session(kind, n, i) {
+  if (n && !DATA[n]) {
+    app.innerHTML = '<div class="loading"><div class="spin"></div>খোলা হচ্ছে</div>';
+    var want = screenKey;
+    loadScript(n).then(function (ok) { return ok || loadKept().then(function () { return !!DATA[n]; }); }).then(function (ok) {
+      if (screenKey !== want) return;
+      if (ok) { screenKey = ''; render(); } else missing(n);
+    });
+    return;
+  }
+  var steps, practice = false;
+  if (kind === 'les') { if (!lessonsOf(DATA[n])[i]) return rep('s/' + n + '/learn'); S.last = n; save(); steps = lessonSteps(n, i); currentTab = 'learn'; }
+  else if (kind === 'test') { if (!LEVELS[i]) return rep('s/' + n + '/test'); steps = testSteps(n, i); }
+  else { var r = reviewSteps(); steps = r.steps; practice = r.practice; if (!steps.length) return rep('review'); }
+  run = { kind: kind, n: n, i: i, steps: steps, pos: 0, sel: null, result: null, right: 0, total: 0, wrong: {}, practice: practice };
+  run.total = steps.filter(function (s) { return s.t !== 'card'; }).length;
+  drawStep();
+}
+function drawStep() {
+  if (run.pos >= run.steps.length) return finish();
+  var q = run.steps[run.pos];
+  var head = '<div class="run-top"><button class="sq" data-act="quit" aria-label="বন্ধ">' + ic('x') + '</button><i class="bar"><u id="rbar" style="width:' + run.pos / run.steps.length * 100 + '%"></u></i><em>' + BN(run.pos + 1) + '/' + BN(run.steps.length) + '</em></div>';
+  var body, foot, two = '';
+  if (q.t === 'card') {
+    var more = isCard(run.pos + 1);
+    body = '<div class="flash" data-act="flip" data-swipe="card" role="button" tabindex="0"><div class="fit">' + wordInfo(q.w) + '</div></div>' +
+      '<p class="hint">' + (more ? 'পাশে সোয়াইপ করে আগে-পরে যেতে পারেন' : 'সব শব্দ দেখা হলো, এবার অনুশীলন') + '</p>';
+    two = ' two';
+    foot = '<button class="btn alt prev" data-act="prev"' + (run.pos ? '' : ' disabled') + '>' + ic('back') + 'পেছনে</button>' +
+      '<button class="btn" data-act="next">' + (more ? 'পরের শব্দ' : 'অনুশীলন শুরু') + '</button>';
+  } else {
+    build(q);
+    body = '<div class="fit">' + questionHTML(q) + '</div>';
+    foot = q.t === 'p' ? '' : '<button class="btn" id="check" data-act="check" disabled>যাচাই করুন</button>';
+  }
+  app.innerHTML = '<div class="run lock">' + head + '<div class="stage' + (run.dir < 0 ? ' back' : '') + '">' + body + '</div><div id="foot">' + (foot ? '<div class="foot' + two + '">' + foot + '</div>' : '') + '</div></div>';
+  lock(true);
+  window.scrollTo(0, 0);
+  fitSoon();
+}
+function isCard(i) { return !!(run.steps[i] && run.steps[i].t === 'card'); }
+function prevCard() {
+  if (!run || !isCard(run.pos) || !isCard(run.pos - 1)) return;
+  run.pos--; run.dir = -1;
+  drawStep();
+}
+function questionHTML(q) {
+  var w = q.w, v;
+  function box(title, mid, sub) { return '<div class="qcard"><h2 class="q-title">' + title + '</h2>' + (sub || '') + '<div class="q-mid">' + mid + '</div></div>'; }
+  function ayahText(list) { return '<div class="ar q-ay" lang="ar">' + list + '</div>'; }
+  if (q.t === 'm') return box('এই শব্দের অর্থ কী?', '<div class="ar q-ar" lang="ar">' + w.a + '</div><div><span class="w-pr">' + esc(w.p) + '</span></div>') + optsHTML(q);
+  if (q.t === 'a') return box('আরবি শব্দ কোনটি?', '<div class="q-mn">' + esc(MN(w)) + '</div>') + optsHTML(q, true);
+  if (q.t === 'c' || q.t === 'f') {
+    v = DATA[w.sn].v[w.ai];
+    var line = v.w.map(function (x) { return x.a === w.a ? (q.t === 'c' ? '<mark>' + x.a + '</mark>' : '<span class="gap"></span>') : x.a; }).join(' ');
+    return box(q.t === 'c' ? 'রঙ করা শব্দটির অর্থ কী?' : 'খালি ঘরে কোন শব্দ বসবে?', ayahText(line) + (q.t === 'f' ? '<p class="q-sub">' + esc(v.t) + '</p>' : '')) + optsHTML(q, q.t === 'f');
+  }
+  if (q.t === 'r') return box('এই আয়াতের অনুবাদ কোনটি?', ayahText(DATA[q.n].v[q.ai].w.map(function (x) { return x.a; }).join(' '))) + optsHTML(q);
+  if (q.t === 'o') return box('শব্দগুলো সাজিয়ে আয়াতটি গড়ুন', orderHTML(q), '<p class="q-sub">' + esc(DATA[q.n].v[q.ai].t) + '</p>');
+  return '<h2 class="q-title">অর্থের সাথে শব্দ মেলান</h2><div class="q-mid"><div class="pairs"><div>' +
+    q.left.map(function (x) { return '<button class="opt" data-act="pair" data-side="m" data-k="' + x.a + '">' + esc(x.m) + '</button>'; }).join('') + '</div><div>' +
+    q.right.map(function (x) { return '<button class="opt" data-act="pair" data-side="a" data-k="' + x.a + '"><span class="ar" lang="ar">' + x.a + '</span></button>'; }).join('') + '</div></div></div>';
+}
+function optsHTML(q, grid) {
+  return '<div class="opts' + (grid ? ' grid' : '') + '">' + q.opts.map(function (o, i) {
+    return '<button class="opt" data-act="choose" data-i="' + i + '">' + (grid ? o.h : '<span class="mk" aria-hidden="true"></span><span class="tx">' + o.h + '</span>') + '</button>';
+  }).join('') + '</div>';
+}
+function orderHTML(q) {
+  var used = {};
+  q.put.forEach(function (i) { used[i] = 1; });
+  return '<div class="line" id="line">' + q.put.map(function (i) { return '<button class="tok" data-act="unput" data-i="' + i + '"><span class="ar" lang="ar">' + q.bank[i] + '</span></button>'; }).join('') + '</div>' +
+    '<div class="bank">' + q.bank.map(function (a, i) { return '<button class="tok" data-act="put" data-i="' + i + '"' + (used[i] ? ' disabled' : '') + '><span class="ar" lang="ar">' + a + '</span></button>'; }).join('') + '</div>';
+}
+function setCheck(on) { var b = $('#check'); if (b) b.disabled = !on; }
+function markWrong(w) { if (w) run.wrong[w.a] = w; }
+function grade() {
+  var q = run.steps[run.pos], ok, answer = '';
+  if (run.result !== null) return;
+  if (q.t === 'o') {
+    ok = q.put.map(function (i) { return q.bank[i]; }).join(' ') === q.want.join(' ');
+    if (!ok) answer = '<span class="ar" lang="ar">' + q.want.join(' ') + '</span>';
+    $$('.tok').forEach(function (b) { b.removeAttribute('data-act'); });
+  } else {
+    if (run.sel === null) return;
+    ok = q.opts[run.sel].ok;
+    $$('.opt').forEach(function (b, i) {
+      b.disabled = true; b.classList.remove('sel');
+      if (q.opts[i].ok) b.classList.add('ok'); else if (i === run.sel) b.classList.add('no');
+    });
+    if (!ok) answer = q.opts.filter(function (o) { return o.ok; })[0].h;
+  }
+  result(ok, answer, q);
+}
+function result(ok, answer, q) {
+  run.result = ok;
+  if (!q.again) { if (ok) run.right++; else markWrong(q.w); }
+  if (!ok && run.kind !== 'test' && !q.again && q.t !== 'p') {
+    var copy = { t: q.t, w: q.w, n: q.n, ai: q.ai, again: true };
+    run.steps.push(copy);
+  }
+  if (run.kind === 'rev' && q.w && !q.again) schedule(q.w.a, ok);
+  chime(ok);
+  if (!ok) toast('ভুল হয়েছে', 'no', 1500);
+  var last = run.pos + 1 >= run.steps.length;
+  var note = q.w ? '<p><span class="ar" lang="ar">' + q.w.a + '</span> মানে ' + esc(MN(q.w)) + '</p>' : (answer ? '<p>সঠিক ক্রম: ' + answer + '</p>' : '<p></p>');
+  if (!ok && q.t === 'r') note = '<p>সঠিক অনুবাদ: ' + answer + '</p>';
+  $('#foot').innerHTML = '<div class="fb' + (ok ? '' : ' bad') + '" role="status"><h3>' + ic(ok ? 'ok' : 'no') + (ok ? pick(['ঠিক হয়েছে', 'চমৎকার', 'একদম ঠিক']) : 'হয়নি') + '</h3>' + note +
+    '<button class="btn' + (ok ? '' : ' red') + '" data-act="next">' + (last ? 'ফল দেখুন' : 'পরেরটি') + '</button></div>';
+  $('#rbar').style.width = (run.pos + 1) / run.steps.length * 100 + '%';
+  refit();
+}
+function pick(a) { return a[Math.random() * a.length | 0]; }
+var pairSel = null;
+function tapPair(btn) {
+  var q = run.steps[run.pos];
+  if (run.result !== null || q.gone[btn.dataset.side + btn.dataset.k]) return;
+  if (!pairSel || !pairSel.isConnected || pairSel.dataset.side === btn.dataset.side) {
+    if (pairSel) pairSel.classList.remove('sel');
+    pairSel = btn; btn.classList.add('sel'); return;
+  }
+  var a = pairSel; pairSel = null;
+  if (a.dataset.k === btn.dataset.k) {
+    [a, btn].forEach(function (b) { q.gone[b.dataset.side + b.dataset.k] = 1; b.classList.remove('sel'); b.classList.add('ok', 'gone'); b.disabled = true; });
+    chime(true);
+    if (Object.keys(q.gone).length === q.ws.length * 2) {
+      var clean = q.miss === 0;
+      run.result = clean; if (clean) run.right++;
+      $('#foot').innerHTML = '<div class="fb"><h3>' + ic('ok') + 'সব মিলেছে</h3><p>' + (clean ? 'একবারও ভুল হয়নি' : 'ভুল হয়েছিল ' + BN(q.miss) + ' বার') + '</p><button class="btn" data-act="next">' + (run.pos + 1 >= run.steps.length ? 'ফল দেখুন' : 'পরেরটি') + '</button></div>';
+      refit();
+    }
+  } else {
+    q.miss++;
+    var mw = q.ws.filter(function (x) { return x.a === a.dataset.k || x.a === btn.dataset.k; }); mw.forEach(markWrong);
+    a.classList.remove('sel');
+    [a, btn].forEach(function (b) { b.classList.add('no'); setTimeout(function () { b.classList.remove('no'); }, 450); });
+    chime(false); toast('মিলল না, আবার দেখুন', 'no');
+  }
+}
+function next() {
+  if (!run) return;
+  var q = run.steps[run.pos];
+  if (q && q.t !== 'card' && run.result === null) return;
+  run.pos++; run.dir = 1; run.sel = null; run.result = null; pairSel = null;
+  drawStep();
+}
+function schedule(key, ok) {
+  var v = S.words[key], t = dayNo();
+  if (!v) return;
+  if (ok) { if (v.due <= t) { v.b = Math.min(5, v.b + 1); v.due = t + GAP[v.b]; } }
+  else { v.b = 0; v.due = t; }
+  save();
+}
+function learnWord(w, weak) {
+  var t = dayNo();
+  if (!S.words[w.a]) {
+    S.words[w.a] = { p: w.p, m: w.m, g: w.g, k: w.k, c: w.c, x: w.x, d: w.d, r: w.r, s: w.s, sn: w.sn, sy: w.sy, al: w.al, at: w.at, nt: w.nt, b: weak ? 0 : 1, due: weak ? t : t + 1 };
+    return true;
+  }
+  if (weak) { S.words[w.a].b = 0; S.words[w.a].due = t; }
+  return false;
+}
+function finish() {
+  var k = run, wrong = Object.keys(k.wrong).map(function (x) { return k.wrong[x]; });
+  var acc = k.total ? Math.min(1, k.right / k.total) : 1, stars = acc >= .9 ? 3 : acc >= .65 ? 2 : 1;
+  var pts, title, tiles, buttons, before = progress().pct;
+  touch();
+  if (k.kind === 'les') {
+    var d = DATA[k.n], lesson = lessonsOf(d)[k.i], fresh = 0;
+    uniq(lesson).forEach(function (w) { if (learnWord(w, !!k.wrong[w.a])) fresh++; });
+    var id = k.n + ':' + k.i; S.les[id] = Math.max(S.les[id] || 0, stars);
+    d.v.forEach(function (v, ai) {
+      var key = k.n + ':' + (ai + 1);
+      var touched = lesson.some(function (w) { return w.ai === ai; });
+      if (!S.ay[key] && touched && v.w.every(function (w) { return S.words[w.a]; })) { S.ay[key] = 1; today().a++; }
+    });
+    today().w += fresh; pts = 10 + stars * 5; S.pts += pts;
+    var gain = progress().pct - before, more = k.i + 1 < lessonsOf(d).length;
+    title = stars === 3 ? 'মাশাআল্লাহ, দারুণ!' : 'পাঠ শেষ হলো';
+    tiles = [['+' + BN(pts), 'পয়েন্ট'], [BN(fresh), 'নতুন শব্দ'], ['+' + BN(gain.toFixed(1)) + '%', 'কুরআনের শব্দ']];
+    buttons = (more ? '<button class="btn" data-act="nextLesson" data-n="' + k.n + '" data-i="' + (k.i + 1) + '">পরের পাঠ</button>' : '') +
+      '<button class="btn' + (more ? ' alt' : '') + '" data-act="back">শেষ করুন</button>';
+  } else if (k.kind === 'test') {
+    pts = k.right * 2; S.pts += pts; today().t++;
+    S.tests.unshift([Date.now(), k.n, k.i, k.right, k.total]); S.tests = S.tests.slice(0, 60);
+    wrong.forEach(function (w) { if (S.words[w.a]) { S.words[w.a].b = 0; S.words[w.a].due = dayNo(); } });
+    title = 'আপনার ফল ' + BN(k.right) + '/' + BN(k.total);
+    tiles = [[BN(Math.round(acc * 100)) + '%', 'সঠিক'], [BN(k.total - k.right), 'ভুল'], ['+' + BN(pts), 'পয়েন্ট']];
+    buttons = '<button class="btn" data-act="again">আবার দিন</button><button class="btn alt" data-act="back">শেষ করুন</button>';
+  } else {
+    pts = k.right * 2; S.pts += pts; today().t++;
+    title = 'ঝালাই শেষ';
+    tiles = [[BN(k.right) + '/' + BN(k.total), 'প্রথমবারেই ঠিক'], [NUM(dueList().length), 'এখনো বাকি'], ['+' + BN(pts), 'পয়েন্ট']];
+    buttons = (dueList().length ? '<button class="btn" data-act="again">আবার ঝালাই</button>' : '') + '<button class="btn' + (dueList().length ? ' alt' : '') + '" data-act="back">শেষ করুন</button>';
+  }
+  save(); run = null; lock(false);
+  var conf = '', colors = ['#f6b42c', '#0f9f68', '#ef424a', '#2a9fd6'], i;
+  if (stars === 3) for (i = 0; i < 36; i++) conf += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;background:' + colors[i % 4] + ';animation-delay:' + (Math.random() * .8).toFixed(2) + 's"></i>';
+  var bigStars = '<div class="big-stars">' + [1, 2, 3].map(function (s) { return '<i class="ic ic-star' + (s <= stars ? ' on' : '') + '"></i>'; }).join('') + '</div>';
+  app.innerHTML = '<div class="run"><div class="stage res"><div class="conf">' + conf + '</div>' + bigStars + '<h2>' + title + '</h2>' +
+    '<div class="tiles">' + tiles.map(function (t) { return '<div><b>' + t[0] + '</b>' + t[1] + '</div>'; }).join('') + '</div>' +
+    (wrong.length ? '<p class="w-lbl" style="margin-bottom:8px">এগুলো আরেকবার দেখে নিন</p><div class="miss">' + wrong.map(function (w) { return '<div><span class="ar" lang="ar">' + w.a + '</span><span>' + esc(MN(w)) + '</span></div>'; }).join('') + '</div>' : '') +
+    '</div><div class="foot">' + buttons + '</div></div>';
+  window.scrollTo(0, 0);
+}
+
+/* ---------- ঝালাই, খাতা, সেটিংস ---------- */
+function reviewTab() {
+  var due = dueList().length, all = Object.keys(S.words), a = 0, b = 0, c = 0;
+  all.forEach(function (k) { var box = S.words[k].b; if (box <= 1) a++; else if (box <= 3) b++; else c++; });
+  app.innerHTML = '<div class="page-h"><h2>ঝালাই</h2><p>ভুলে যাওয়ার আগেই শব্দ আবার সামনে আসে</p></div><main class="wrap">' +
+    '<section class="card due"><div class="big star8">' + ic(all.length && !due ? 'check' : 'repeat') + '</div>' +
+    (all.length ? '<h3>' + (due ? BN(due) + 'টি শব্দ আজ ঝালাই করুন' : 'আজকের ঝালাই শেষ') + '</h3><p>' + (due ? 'একবারে 10টি করে আসবে' : 'চাইলে শেখা শব্দগুলো আবার অনুশীলন করতে পারেন') + '</p><button class="btn' + (due ? '' : ' alt') + '" data-act="review">' + (due ? 'ঝালাই শুরু' : 'অনুশীলন করুন') + '</button>'
+      : '<h3>এখনো কোনো শব্দ শেখা হয়নি</h3><p>একটি পাঠ শেষ করলে শব্দগুলো এখানে আসবে</p><button class="btn" data-act="tab" data-to="home">পাঠে যান</button>') +
+    '</section><div class="boxes"><div><b>' + BN(a) + '</b>নতুন</div><div><b>' + BN(b) + '</b>মনে বসছে</div><div><b>' + BN(c) + '</b>পাকা</div></div>' +
+    '<p class="about">ঠিক বলতে পারলে শব্দটি 1, 3, 7, 16, তারপর 35 দিন পরে আবার আসবে। ভুল হলে আবার প্রথম থেকে।</p></main>' + navHTML('review');
+}
+function khata(tab) {
+  var body = '';
+  if (tab === 'words') {
+    var keys = Object.keys(S.words).reverse();
+    body = keys.length ? '<div class="list">' + keys.map(function (k) {
+      var v = S.words[k];
+      return '<div class="wl"><div class="t"><b>' + esc(MN(v)) + '</b><small>কুরআনে ' + NUM(v.c) + ' বার</small></div><span class="ar" lang="ar">' + k + '</span></div>';
+    }).join('') + '</div>' : '<div class="card empty">পাঠ শেষ করলে শেখা শব্দ এখানে লেখা থাকবে</div>';
+  } else {
+    tab = 'tests';
+    body = S.tests.length ? '<div class="list">' + S.tests.map(function (t) {
+      var d = new Date(t[0]), date = BN(d.getDate()) + '/' + BN(d.getMonth() + 1) + '/' + BN(d.getFullYear());
+      return '<div class="log"><span class="num star8">' + BN(t[1]) + '</span><div class="t"><b>সূরা ' + esc(SURAHS[t[1] - 1] ? sName(t[1]) : '') + '</b><small>' + (LEVELS[t[2]] ? LEVELS[t[2]].name : '') + ', ' + date + '</small></div><span class="score">' + BN(t[3]) + '/' + BN(t[4]) + '</span></div>';
+    }).join('') + '</div>' : '<div class="card empty">পরীক্ষা দিলে ফল এখানে লেখা থাকবে</div>';
+  }
+  app.innerHTML = '<div class="page-h"><h2>খাতা</h2></div><main class="wrap"><div class="seg two"><button data-act="khata" data-t="tests" class="' + (tab === 'tests' ? 'on' : '') + '">পরীক্ষার ফল</button><button data-act="khata" data-t="words" class="' + (tab === 'words' ? 'on' : '') + '">আমার শব্দ</button></div>' + body + '</main>' + navHTML('khata');
+}
+function sw(k, title, sub, on) {
+  return '<button class="set" role="switch" aria-checked="' + on + '" data-act="toggle" data-k="' + k + '"><span class="t">' + title + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="sw"></span></button>';
+}
+function settings() {
+  app.innerHTML = topBar('সেটিংস') + '<main class="wrap">' +
+    '<div class="list"><div class="ar preview" lang="ar">' + BISMILLAH + '</div><div class="set"><span class="t">আরবি লেখার আকার</span><span class="step"><button class="sq" data-act="size" data-v="-0.1" aria-label="ছোট করুন">' + ic('minus') + '</button><button class="sq" data-act="size" data-v="0.1" aria-label="বড় করুন">' + ic('plus') + '</button></span></div>' +
+    sw('pr', 'বাংলা উচ্চারণ', 'পড়ার পাতায় দেখাবে', S.set.pr) + sw('mn', 'বাংলা অর্থ', 'বন্ধ রেখে নিজেকে যাচাই করুন', S.set.mn) +
+    sw('theme', 'রাতের রং', '', S.set.theme === 'dark') + sw('snd', 'আওয়াজ', 'ঠিক বা ভুল হলে ছোট শব্দ', S.set.snd) + '</div>' +
+    '<h2 class="sec">তথ্য</h2><div class="list"><button class="set" data-act="pick">' + ic('file') + '<span class="t">সূরার ফাইল বেছে দিন<small>পাশের ফাইল নিজে না খুললে এটি ব্যবহার করুন</small></span></button>' +
+    '<button class="set" data-act="wipe" style="color:var(--red)">' + ic('trash') + '<span class="t">সব অগ্রগতি মুছুন</span></button></div>' +
+    '<p class="about">কুরআন ওয়ার্ডস - অনুবাদ, সংস্করণ 1.2<br>আরবি লেখা ও শব্দ-গণনা: তানযীল উসমানী পাঠ ও Quranic Arabic Corpus। সূরার শুরুর বিসমিল্লাহ (ফাতিহার প্রথম আয়াত ও নামলের 30 ছাড়া) গণনায় নেই।<br>শেখা শব্দের শতাংশ হিসাব হয় কুরআনের মোট 77,429টি শব্দের ভিত্তিতে।<br>আয়াতের অনুবাদ প্রতিটি সূরার নিচে লেখা আছে।<br>অন্য আয়াতের অর্থগুলো শেখার সহায়ক, তাফসীরের জন্য আলেমের সাহায্য নিন।</p></main>' + navHTML('set');
+}
+function dialog(title, text, yes, fn) {
+  document.getElementById('toast').classList.remove('on');
+  layer.innerHTML = '<div class="veil"><div class="dialog" role="alertdialog" aria-modal="true"><h3>' + title + '</h3><p>' + text + '</p><button class="btn red" id="yes">' + yes + '</button><button class="btn alt" id="no">থাক</button></div></div>';
+  $('#yes').onclick = function () { layer.innerHTML = ''; fn(); };
+  $('#no').onclick = function () { layer.innerHTML = ''; };
+}
+
+/* ---------- চাপ দিলে কী হবে ---------- */
+var ACT = {
+  back: function () { back(); },
+  tab: function (b) {
+    var to = b.dataset.to, here = path().split('/')[0];
+    if (to === here) return;
+    if (to === 'home') { if (depth > 0) history.go(-depth); else rep('home'); }
+    else if (here === 'review' || here === 'khata' || here === 'set') rep(to);
+    else go(to);
+  },
+  open: function (b) {
+    var n = +b.dataset.n;
+    if (DATA[n]) go('s/' + n);
+    else loadScript(n).then(function (ok) {
+      if (ok) { found(n); go('s/' + n); }
+      else { toast('সূরা ' + sName(n) + ' এখনো যোগ হয়নি', 'no'); }
+    });
+  },
+  filter: function (b) { onlyHave = b.dataset.v === '1'; $('#chips').innerHTML = chipsHTML(); filterRows(); },
+  pick: function () { var f = document.getElementById('file'); f.value = ''; f.click(); },
+  seg: function (b) { if (b.dataset.t !== currentTab) rep('s/' + b.dataset.n + '/' + b.dataset.t); },
+  page: function (b) { var n = +b.dataset.n; pageOf[n] = +b.dataset.v; surah(n, 'read'); window.scrollTo(0, 0); },
+  mark: function (b) {
+    var n = +b.dataset.n, i = +b.dataset.i, key = n + ':' + (i + 1);
+    if (S.ay[key]) delete S.ay[key]; else { S.ay[key] = 1; touch(); today().a++; S.pts += 2; chime(true); }
+    save(); $('#ay' + i).outerHTML = ayahHTML(DATA[n], i);
+    if (S.ay[key] && today().a === 3) toast('আজকের 3টি আয়াত পড়া হলো', 'ok');
+  },
+  word: function (b) { go('s/' + b.dataset.n + '/w/' + b.dataset.a + '/' + b.dataset.w); },
+  peek: function (b) { rep('s/' + b.dataset.n + '/w/' + b.dataset.a + '/' + b.dataset.w); },
+  veil: function (b, e) { if (e.target === b) back(); },
+  lesson: function (b) { go('les/' + b.dataset.n + '/' + b.dataset.i); },
+  nextLesson: function (b) { screenKey = ''; rep('les/' + b.dataset.n + '/' + b.dataset.i); },
+  test: function (b) { go('test/' + b.dataset.n + '/' + b.dataset.i); },
+  review: function () { go('rev'); },
+  again: function () { screenKey = ''; render(); },
+  quit: function () {
+    if (run && run.pos > 0) dialog('বন্ধ করবেন?', 'এই দফার উত্তরগুলো জমা হবে না।', 'হ্যাঁ, বন্ধ করুন', back);
+    else back();
+  },
+  next: function () { next(); },
+  prev: function () { prevCard(); },
+  more: function (b) {
+    $$('.face', b.closest('.fit')).forEach(function (f) { f.hidden = !f.hidden; });
+    refit();
+  },
+  flip: function () {
+    var open = $('.flash [data-face="more"]');
+    if (open && !open.hidden) return ACT.more(open);     // বাড়তি অর্থ খোলা থাকলে চাপ দিলে শব্দে ফেরে
+    if (isCard(run.pos + 1)) return next();
+    var b = $('#foot [data-act="next"]');        // শেষ কার্ডে ভুল করে অনুশীলন শুরু হবে না, বোতামটি নড়ে দেখায়
+    b.classList.remove('nudge'); void b.offsetWidth; b.classList.add('nudge');
+  },
+  choose: function (b) {
+    if (run.result !== null) return;
+    $$('.opt').forEach(function (o) { o.classList.remove('sel'); });
+    b.classList.add('sel'); run.sel = +b.dataset.i; setCheck(true);
+  },
+  check: function () { grade(); },
+  put: function (b) { var q = run.steps[run.pos]; if (run.result !== null) return; q.put.push(+b.dataset.i); $('.q-mid').innerHTML = orderHTML(q); setCheck(q.put.length === q.bank.length); refit(); },
+  unput: function (b) { var q = run.steps[run.pos]; if (run.result !== null) return; q.put.splice(q.put.indexOf(+b.dataset.i), 1); $('.q-mid').innerHTML = orderHTML(q); setCheck(false); refit(); },
+  pair: function (b) { tapPair(b); },
+  khata: function (b) { if (path() !== 'khata/' + b.dataset.t) rep('khata/' + b.dataset.t); },
+  toggle: function (b) {
+    var k = b.dataset.k;
+    if (k === 'theme') S.set.theme = S.set.theme === 'dark' ? 'light' : 'dark'; else S.set[k] = !S.set[k];
+    b.setAttribute('aria-checked', k === 'theme' ? S.set.theme === 'dark' : S.set[k]);
+    save(); applySettings();
+  },
+  size: function (b) {
+    S.set.fs = Math.min(1.5, Math.max(.8, Math.round((S.set.fs + +b.dataset.v) * 10) / 10));
+    save(); applySettings(); toast('লেখার আকার ' + BN(Math.round(S.set.fs * 100)) + '%');
+  },
+  wipe: function () {
+    dialog('সব মুছে ফেলবেন?', 'শেখা শব্দ, পয়েন্ট আর পরীক্ষার ফল আর ফেরত আনা যাবে না।', 'হ্যাঁ, মুছে দিন', function () {
+      var keep = S.set; S = fresh(); S.set = keep; save(); toast('সব মুছে গেছে', 'ok'); screenKey = ''; render();
+    });
+  }
+};
+document.addEventListener('click', function (e) {
+  if (Date.now() - swipedAt < 350 && e.target.closest('[data-swipe]')) return;
+  var b = e.target.closest('[data-act]');
+  if (!b || b.disabled || !ACT[b.dataset.act]) return;
+  ACT[b.dataset.act](b, e);
+});
+document.addEventListener('input', function (e) { if (e.target.id === 'q') { query = e.target.value.trim(); filterRows(); } });
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && layer.firstChild) { if (path().indexOf('/w/') > 0) back(); else layer.innerHTML = ''; }
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('flash')) { e.preventDefault(); ACT.flip(); }
+});
+document.getElementById('file').addEventListener('change', function (e) { if (e.target.files.length) importFiles(e.target.files); });
+
+/* ---------- পাশে সোয়াইপ: কার্ডে আর শব্দের শিটে ---------- */
+var drag = null, swipedAt = 0;
+function swipeButton(kind, dir) {       // dir: 1 পরের, -1 আগের
+  if (kind === 'word') return $('.sheet-nav [data-dir="' + dir + '"]');
+  if (dir < 0) return $('#foot [data-act="prev"]');
+  return run && isCard(run.pos + 1) ? $('#foot [data-act="next"]') : null;
+}
+function canSwipe(kind, dir) { var b = swipeButton(kind, dir); return !!b && !b.disabled; }
+function moving(area) { return $('.slide', area) || area; }
+document.addEventListener('touchstart', function (e) {
+  var area = e.target.closest && e.target.closest('[data-swipe]');
+  drag = area && e.touches.length === 1 ? { area: area, x: e.touches[0].clientX, y: e.touches[0].clientY, dx: 0, axis: '' } : null;
+}, { passive: true });
+document.addEventListener('touchmove', function (e) {
+  if (e.touches.length > 1) { e.preventDefault(); return; }     // দুই আঙুলে জুম নয়
+  if (!drag) return;
+  var dx = e.touches[0].clientX - drag.x, dy = e.touches[0].clientY - drag.y;
+  if (!drag.axis && Math.abs(dx) + Math.abs(dy) > 10) drag.axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+  if (drag.axis !== 'x') return;
+  drag.dx = dx;
+  var el = moving(drag.area);
+  el.className = el.className.replace(/ from-[lr]/, '');
+  el.style.transition = 'none';
+  el.style.transform = 'translateX(' + dx * (canSwipe(drag.area.dataset.swipe, dx < 0 ? 1 : -1) ? 1 : .2) + 'px)';
+}, { passive: false });
+function endDrag(cancelled) {
+  var d = drag; drag = null;
+  if (!d || d.axis !== 'x') return;
+  swipedAt = Date.now();
+  var dir = d.dx < 0 ? 1 : -1, kind = d.area.dataset.swipe, el = moving(d.area);
+  if (!cancelled && Math.abs(d.dx) > 55 && canSwipe(kind, dir)) { var b = swipeButton(kind, dir); ACT[b.dataset.act](b); }
+  else { el.style.transition = 'transform .2s'; el.style.transform = ''; }
+}
+document.addEventListener('touchend', function () { endDrag(false); });
+document.addEventListener('touchcancel', function () { endDrag(true); });
+
+/* ---------- কিছু কপি বা সিলেক্ট হবে না, জুমও হবে না ---------- */
+['copy', 'cut', 'contextmenu', 'selectstart', 'dragstart'].forEach(function (type) {
+  document.addEventListener(type, function (e) {
+    var el = e.target.nodeType === 3 ? e.target.parentNode : e.target;
+    if (!(el && el.closest && el.closest('input'))) e.preventDefault();
+  });
+});
+['gesturestart', 'gesturechange'].forEach(function (type) { document.addEventListener(type, function (e) { e.preventDefault(); }, { passive: false }); });
+window.addEventListener('resize', refit);
+
+/* ---------- শুরু ---------- */
+try { history.scrollRestoration = 'manual'; } catch (e) {}
+if (history.state && typeof history.state.d === 'number') depth = history.state.d;
+else try { history.replaceState({ d: 0 }, ''); } catch (e) {}
+/* সরাসরি ভেতরের পাতায় খোলা হলেও ব্যাক বাটন যেন আগে হোমে নেয় */
+if (path() !== 'home') {
+  document.addEventListener('click', function guard() {
+    document.removeEventListener('click', guard, true);
+    if (depth !== 0 || path() === 'home') return;
+    var here = location.hash;
+    try { history.replaceState({ d: 0 }, '', '#/home'); history.pushState({ d: 1 }, '', here); depth = 1; } catch (e) {}
+  }, true);
+}
+window.addEventListener('hashchange', onHash);
+today(); applySettings(); render();
+scan();
+})();
+</script>
+</body>
+</html>
